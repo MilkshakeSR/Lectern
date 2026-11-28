@@ -12,9 +12,17 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
   </a>
 </p>
 
-**New in 1.10:** a clean page with the formatting toolbar one click away, a study timer at the top of every page (with breaks, a daily goal and focus sounds), an outline, find and replace, Australian English spelling that knows your key terms, snippets, and two pages side by side.
+**New in 1.11:** click any page in the graph to see everything it connects to, and exactly where each link appears; link to any page, heading or paragraph in a couple of keystrokes; a knowledge map of what you know; live embeds and whiteboards; and a hands-on tutorial that keeps up with every update.
 
 ## Screenshots
+| Click a page in the graph to see its connections | Exactly where each connection appears | Link to any page, heading or paragraph |
+| --- | --- | --- |
+| ![The graph focused on a lecture: pages it links to on the right, pages linking to it on the left, with a side panel listing each group](screenshots/21-graph-focus.png) | ![The connection panel: each place the link appears, with its heading, sentence and an Open Here button](screenshots/22-connection.png) | ![The link picker with search, scope tabs and folder chips](screenshots/23-link-picker.png) |
+
+| A hands-on tutorial | The knowledge map |
+| --- | --- |
+| ![The tutorial spotlighting the page timer with a coach-mark bubble](screenshots/24-tutorial.png) | ![The graph coloured by mastery, with weak spots listed beside it](screenshots/25-knowledge-map.png) |
+
 | A clean page: the toolbar stays hidden until you want it | The timer running in the page header, with the toolbar shown | The timer: presets, breaks and today's focus |
 | --- | --- | --- |
 | ![A lecture page with no formatting toolbar, and one row of buttons at the top](screenshots/18-clean-page.png) | ![The page header showing 24:13 left in a focus session, with the formatting toolbar slid down over the page](screenshots/19-timer-and-toolbar.png) | ![The timer popover: a large countdown ring, Pause, Reset and Skip, preset times, breaks and today's focus time against the daily goal](screenshots/20-timer-popover.png) |
@@ -70,6 +78,8 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
 - **Study Coach** for every subject: what to focus on this week, weak topics, how to prepare for the next assessment, techniques that work, and “Plan my week”. **Ask about this subject** answers from your own notes and slides, with sources.
 - **A planner built for semesters.** Week numbers (Macquarie's dates built in), your class timetable with .ics import, tasks with natural-language quick add, assessment milestones, **Plan My Week**, an “I'm behind” catch-up, exam revision plans, Day, Week, Month, Semester and Agenda views, reminders, and optional Apple Calendar and Reminders sync.
 - **Timer and grades:** one study timer on every page, in the menu bar and in the Planner: focus sessions and breaks (25/5, 50/10, 90/20 or your own), a stopwatch, gentle chimes and notifications, focus sounds, a daily goal and streak, and your focus time logged to each subject. Plus a grade calculator with HD/D/Cr/P/F bands.
+- **Connected notes:** a graph where clicking a page shows everything it connects to and exactly where each link appears (heading, sentence, slide, Open Here); a link picker for any page, heading or paragraph; typed links (builds on, prerequisite for…); backlinks and unlinked mentions on every page; a knowledge map coloured by how well you know each page; a concept map; study paths; live embeds; and Boards (whiteboards saved as JSON Canvas).
+- **A tour that keeps up:** Help → Take the Tutorial for a hands-on tour with a practice unit, and Show Me What's New after every update.
 - **Find anything:** instant search across pages, slide text, recording transcripts and flashcards, plus a command palette (⇧⌘P).
 - **Yours, as files:** subjects are folders and pages are Markdown, in a University folder you choose. Put it in iCloud Drive or OneDrive for automatic backup. Version history keeps 50 versions of every page, and deleted items go to the Trash.
 - Lecture recordings can be **transcribed on your Mac** and used with the slides (for personal study only, per your university's rules).
