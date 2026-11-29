@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.12.0</title>
+            <pubDate>Sun, 29 Nov 2026 12:30:36 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.12.0</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.12.0</h2><p>Help button in Settings with everything in the Help menu</p><h3>Added</h3><ul><li>A Help button at the bottom of the Settings sidebar with everything in the Help menu (tutorial, Feature Guide, Getting Started, What&#x27;s New, keyboard shortcuts, release notes, Troubleshoot, Report a Problem, log folder).</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.12.0/Lectern.dmg" length="11741081" type="application/octet-stream" sparkle:edSignature="Deudx6mzdxVi362KxWdl7LnQFnOoWTQBMQ+TbdQZNlxiMyOo1/ejbXbxrCsWrSnM+ON0o5IxOEV5OjDHRtwCAQ=="/>
+        </item>
+        <item>
             <title>1.11.0</title>
             <pubDate>Sun, 29 Nov 2026 03:04:35 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.10.0</h2><p>Hide-able writing toolbar, page timer with breaks, cleaner version display, and faster writing tools</p><h3>Added</h3><ul><li>**Page timer.** A clock at the top of every page shows the time left while it runs (with a ring that empties, green on breaks, amber in the last minute). Its popover has Start/Pause, Reset, Skip, presets from 5 to 90 minutes or any time you type (&quot;1h 15m&quot;), a stopwatch, and breaks: short and long breaks with Classic 25/5, 50/10 and 90/20, auto-start, and progress dots. ⌥⌘P starts and pauses it from anywhere.</li><li>**When time is up:** a notification with Start break / Skip break / +5 minutes, a gentle chime (made by Lectern), a break suggestion, and optionally a dimmed page while you&#x27;re on a break. If your Mac was asleep when it ended, you&#x27;re told so when it wakes.</li><li>**Timer extras:** &quot;What did you work on?&quot; after each focus session (shown in Recent focus sessions on Home), a daily focus goal with a streak, focus sounds (rain, white noise, brown noise, café) and Quiet during focus, which holds Lectern&#x27;s non-urgent notifications until the break.</li><li>**Outline** (⌥⌘O): the page&#x27;s headings beside it; click to jump, drag to move a whole section.</li><li>**Find and replace** (⌘F, ⌥⌘F) with match case, whole words, highlights in the page and on the scrollbar, and one-step undo for Replace All.</li><li>**Writing helpers:** spelling in Australian English with your subjects&#x27; key terms never flagged, snippets (;def, ;ex…), key-term autocomplete (Tab), and a word goal per page.</li><li>**Open Beside:** two pages side by side (right-click a page, or Option-click it).</li><li>**About Lectern** shows the version, with the build number in a tooltip and Copy Version Details for bug reports.</li></ul><h3>Changed</h3><ul><li>**The formatting toolbar is hidden until you press the Aa button** at the top of a page (⌃⌘T, or View → Show Formatting Toolbar). It slides over the page without moving your text, and Settings → Editor can show it always or while you type. The selection menu, the / menu and every formatting shortcut work as before.</li><li>**One timer for the whole app.** The page clock, the menu bar timer and the Planner all control the same timer, which keeps exact time in the background, across sleep and after quitting. It replaces the old Pomodoro timer; your focus and break lengths carry over.</li><li>**The page header is one row of buttons**, with less-used ones in the … menu when the window is narrow. Choose and order them in Settings → Editor.</li><li>The version shows as &quot;Version 1.10.0&quot; everywhere (no build number in brackets).</li><li>New Settings tabs: Editor and Timer.</li></ul><h3>Fixed</h3><ul><li>Pressing ⌘Z straight after opening a page could bring back the previous page&#x27;s text, which autosave then saved into the page you were on (BUG-018).</li><li>Summarising a page a second time could delete what you&#x27;d written below the summary when the page had no heading after it; Study Pack sections had the same problem for text typed after them (BUG-019).</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.10.0/Lectern.dmg" length="10757524" type="application/octet-stream" sparkle:edSignature="QmjwGTTj2DAjdF9YP3WtZx2pAJtbqubO7Z8/wfDLnEjEdwp+O36LcH6j17SZ5fLupatH+JxNE69vJyIg80NeCw=="/>
-        </item>
-        <item>
-            <title>1.9.0</title>
-            <pubDate>Mon, 23 Nov 2026 12:59:04 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.9.0</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.9.0</h2><p>Lecture notes in Summary Studio, Process Lectures, smarter default models and automatic search by meaning</p><h3>Changed</h3><ul><li>**Generate Notes is now Summary Studio&#x27;s &quot;Lecture notes&quot; type**: overview, objectives, detailed notes by topic with slide citations and practice questions, key terms (into the subject glossary) and a summary, built from the same checked facts as every summary and checked against the slides. Notes from a link use it too.</li><li>**Process Lectures…** (Study menu, and a subject or folder&#x27;s right-click menu) makes lecture notes, summaries, flashcards or Study Packs for every lecture in one place, replacing Summarise All…, Make Study Packs, Generate Flashcards for All Lectures and the Processing Queue menu item.</li><li>**Auto is the default model for each task**: your chosen model writes notes, summaries and chat; a small, fast model finds and checks facts and makes flashcards and quizzes (Haiku if you use Claude). Choices you made yourself are kept.</li><li>**Search by meaning turns on by itself** when an embedding model (such as embeddinggemma) is installed in Ollama; you can still turn it off.</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.9.0/Lectern.dmg" length="10381125" type="application/octet-stream" sparkle:edSignature="iOjdpd2AqBunp9SV96W0WcpXhOd9hu9iZKtYyAieiVoasRhdNiY+cBFGgiv8zVdnl15OosXDpPQltFmMeOl/Bw=="/>
         </item>
     </channel>
 </rss>
