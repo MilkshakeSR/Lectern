@@ -12,9 +12,15 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
   </a>
 </p>
 
-**New in 1.13:** set up a whole unit from its unit guide (assessments, due dates, rubrics, learning outcomes and the weekly schedule, after you check each item), see your iLearn deadlines in the Planner with a note when one moves, and start a new semester in a minute with the new semester wizard.
+**New in 1.14:** highlight, draw and add notes on your slides (your PDF is never changed), turn highlights into notes and flashcards, and record lectures linked to your notes: click ▶ beside any paragraph to hear the moment you wrote it, then fill the gaps from the transcript.
+
+**New in 1.13:** set up a whole unit from its unit guide, see your iLearn deadlines in the Planner, and start a new semester with the new semester wizard.
 
 ## Screenshots
+| Annotated slides and the highlights panel |
+| --- |
+| ![Slides beside a lecture page with yellow and red highlights, a pen drawing and a sticky note, and the highlights panel listing them by slide](screenshots/28-annotations.png) |
+
 | Check what Lectern found in a unit guide | The new semester wizard |
 | --- | --- |
 | ![The unit guide review: unit details, assessments with weightings, due dates and page numbers, learning outcomes and the weekly schedule, each with a tick box](screenshots/26-unit-guide.png) | ![The new semester wizard's first step: choosing last semester's units to archive](screenshots/27-new-semester.png) |
@@ -56,6 +62,8 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
 | ![Home dashboard](screenshots/1-dashboard.png) | ![Subject home](screenshots/2-subject.png) | ![Flashcard review](screenshots/4-flashcards.png) |
 
 ## Features
+- **Annotate slides and readings:** highlight with colours that mean something (key idea, don't understand, example, definition), underline, strike through, draw, add shapes, text boxes and sticky notes. The original PDF is never changed; export an annotated copy any time. The highlights panel turns marks into quotes in your notes or flashcards that keep their slide.
+- **Record lectures, linked to your notes:** each paragraph you type remembers when you wrote it, so ▶ replays that moment (0.5×–2.5×, skip silence, bookmarks). Transcribe on your Mac and **Fill Gaps** shows what you missed under each heading.
 - **Unit guides in one step:** drop a unit guide (PDF, Word or a link from unitguides.mq.edu.au) onto a unit. Lectern fills in assessments with weightings, due dates (even "Week 6 Friday"), rubrics and hurdles, learning outcomes, the weekly schedule and readings, and shows every item with its page number before anything changes. An updated guide shows exactly what changed.
 - **iLearn calendar:** connect iLearn's calendar export and its deadlines appear in the Planner, matched to your units and assessments, with a note when a date moves. Dates you've changed yourself are never overwritten.
 - **New semester wizard:** archive last semester (still searchable), set the new dates, add your units by code, import their guides and keep reviewing flashcards from earlier units.
@@ -115,7 +123,7 @@ checks its signature, installs it and reopens. You can also turn on automatic in
 ## Privacy
 Your notes, flashcards and quizzes stay in your University folder; the search index and page history stay on your Mac.
 **With Claude, only the content used for an AI action is sent to Anthropic, and only when you click it** (for example, a lecture's slides when you click Generate Notes), using your own API key, which is kept in your Keychain. With Ollama on your Mac, nothing leaves your Mac.
-Recordings are transcribed on-device, and OCR, read-aloud and semantic search all run on your Mac. Review on Phone only works on your home network, only while you turn it on, with a one-time key. There are no analytics or tracking (an optional, off-by-default count of which features you use stays on your Mac, in Diagnostics). Unit guides are read on your Mac with your local model (or sent to Claude only if you've chosen Claude), and a copy is kept in the unit's folder. If you connect your iLearn calendar, its private link is kept in your Keychain and Lectern fetches only that calendar from iLearn every few hours while it's open; nothing is sent to iLearn. Lectern also contacts the sites of links you paste, Crossref and Open Library when you look up a DOI or ISBN (only that number is sent), and GitHub to check for updates.
+Recordings are transcribed on-device, and OCR, read-aloud and semantic search all run on your Mac. Review on Phone only works on your home network, only while you turn it on, with a one-time key. There are no analytics or tracking (an optional, off-by-default count of which features you use stays on your Mac, in Diagnostics). Lecture recordings are made only when you choose Record Lecture, stay in the unit's folder and are transcribed on your Mac; highlights and drawings are saved in a small file beside each PDF. Unit guides are read on your Mac with your local model (or sent to Claude only if you've chosen Claude), and a copy is kept in the unit's folder. If you connect your iLearn calendar, its private link is kept in your Keychain and Lectern fetches only that calendar from iLearn every few hours while it's open; nothing is sent to iLearn. Lectern also contacts the sites of links you paste, Crossref and Open Library when you look up a DOI or ISBN (only that number is sent), and GitHub to check for updates.
 
 **Academic integrity:** Lectern is for learning. It explains, quizzes and gives feedback, but won't write your assessments.
 
