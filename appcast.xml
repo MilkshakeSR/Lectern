@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.17.0</title>
+            <pubDate>Mon, 30 Nov 2026 11:41:50 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.17.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.17.0</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.17.0</h2><p>Maths, science and code: code cells, plots, equations, chemistry</p><h3>Added</h3><ul><li>**Code cells.** Python, JavaScript and Swift blocks run with the languages installed on your Mac (▶ Run or ⇧Return). Output, errors (with your cell&#x27;s line numbers) and matplotlib plots appear under the cell and are saved with the page. Each run uses a temporary folder, a time limit (10 s by default), a memory limit and a Stop button, and macOS&#x27;s sandbox keeps it out of your University folder unless you allow a page&#x27;s unit. Missing languages come with install steps.</li><li>**Plots.** Type / → Plot and write functions (y = sin(x)/x) with optional ranges; zoom and pan, and the plot is saved as an image for Word and PDF exports.</li><li>**Visual equation editor.** Click an equation to edit it visually (MathLive), with a palette of fractions, roots, matrices and Greek letters beside the LaTeX and a live preview. Displayed equations are numbered, and \eqref{name} refers to one labelled with \label{name} (&quot;Eq. 2&quot;), in the page and in exports. From Image… turns a screenshot of an equation into LaTeX (read by Claude if you use Claude, otherwise a clearly labelled best guess from text recognition on your Mac).</li><li>**Chemistry and units.** Formulas get their subscripts as you type (H2O → H₂O, real elements only, so unit codes like COMP1010 are left alone); / → SI units tidies a paragraph&#x27;s units.</li><li>**Flashcards from code and equations.** Predict-the-output and find-the-bug cards from a code cell, and what-each-term-means cards from an equation.</li><li>Tutorial: a new &quot;Maths, science and code&quot; chapter.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.17.0/Lectern.dmg" length="14320671" type="application/octet-stream" sparkle:edSignature="Hz3bsf8gVVtSD3n+fmTUTFOPkS9nM+Iu43PxHfwV8p3lUxWqHKuMubXwPiZWK5+91UsxHwTYrktNVdbnS70lAg=="/>
+        </item>
+        <item>
             <title>1.16.0</title>
             <pubDate>Mon, 30 Nov 2026 10:48:19 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.15.1</h2><p>Fixes a page that could show blank after moving between pages</p><h3>Fixed</h3><ul><li>A page could show an empty text area after moving between pages until something made it redraw; the editor now always returns to the page on screen (BUG-032).</li><li>New README screenshots of the assignment workspace.</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.15.1/Lectern.dmg" length="13088494" type="application/octet-stream" sparkle:edSignature="Ur+M+5HZc4fSctXJQqtAcV6UorRgBv+BkPgmrqKMRaO8TkhhDPzNrMj/b2YCOFd4PFJtf7FEiN8exQ1sIErCCQ=="/>
-        </item>
-        <item>
-            <title>1.15.0</title>
-            <pubDate>Mon, 30 Nov 2026 00:16:06 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>1.15.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.15.0</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.15.0</h2><p>An assignment workspace with citations, feedback and Word export</p><h3>Added</h3><ul><li>**Assignment workspace.** Assessment pages keep the task, rubric and word limit pinned beside your writing (from the unit guide import, or paste them; rubric tables from Word, PDFs and iLearn are read into criteria and bands). A live word count in the header turns orange near the limit and red past it.</li><li>**Plan your structure.** Give each section a share of the word limit and watch the words under each heading. Choose what counts: headings, the reference list, citations, quotations, tables and captions, plus the allowance over the limit.</li><li>**Cite as you write.** Type @ or press ⇧⌘C to cite a source from the unit&#x27;s References in APA 7, Harvard (AGPS), MLA 9, Chicago or IEEE, with a page number if you like. The reference list at the end writes and updates itself, and changing the style rewrites every citation.</li><li>**Research board.** This assessment&#x27;s sources, saved quotes with page numbers, your highlights from the unit&#x27;s PDFs, and notes that link to the assessment, each a click from going into the page.</li><li>**Feedback on your own draft.** A checklist and your own band estimate for each rubric criterion, and AI feedback that points to specific paragraphs. It never writes any of the assignment, and its band estimates are labelled as a guide.</li><li>**Clarity suggestions.** Gentle, dismissible underlines for long sentences, passive voice, repeated words and weak topic sentences.</li><li>**Similarity check.** Compares your draft with the notes, slides, transcripts, highlights and quotes stored in Lectern, on your Mac, and shows wording that closely follows a source without quotation marks or a citation, side by side. It isn&#x27;t the university&#x27;s checker.</li><li>**Draft snapshots.** Save Draft 1, Draft 2 and Final, and compare any two side by side.</li><li>**Export to Word.** A .docx with real Word styles, page numbers, a cover page (your name only if you type it), tables, images, equations as Word maths and a reference list with a hanging indent, after a submission checklist (word count, rubric, references and the file name your unit asks for). PDF too, and any page can be exported to Word.</li><li>Tutorial: a new &quot;Writing assignments&quot; chapter.</li></ul><h3>Fixed</h3><ul><li>Switching your Mac between Light and Dark while Lectern is open now re-themes the page straight away; the text could stay dark on a dark page (BUG-030).</li><li>Lectern no longer mistakes its own save for a change made outside it, which could repeat lines in a page (BUG-029).</li><li>Text between a &quot;&lt;&quot; and a later &quot;&gt;&quot; (common in maths and programming notes) is searchable and counted again; the search index is rebuilt once (BUG-031).</li><li>The timer&#x27;s break settings row is a simple button whose VoiceOver position matches what you see.</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.15.0/Lectern.dmg" length="13085898" type="application/octet-stream" sparkle:edSignature="Kj60GXv4nk+9ScQ6Li9bmsZuEcSDynHK01cCf5Yq+yp/Go6h9TypYC/j0HrQTgmU7+WsppPeOSuWE2FvXG5jDA=="/>
         </item>
     </channel>
 </rss>
