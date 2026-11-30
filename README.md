@@ -12,7 +12,9 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
   </a>
 </p>
 
-**New in 1.17:** for maths, science and programming units: Python, JavaScript and Swift cells that run on your Mac (safely kept out of your notes folder), interactive plots, a visual equation editor with numbered equations and references, chemistry and SI-unit formatting, and flashcards from code and equations.
+**New in 1.18:** every AI action shows whether it runs on your Mac or uses Claude before it starts (with Ollama, nothing goes to Claude unless you choose it), model speed and quality scores with the best model for each task, model updates and one-click removal of unused models, 👍/👎 ratings that teach local models your style, and cheaper Claude use with caching, half-price batches and a monthly cost report.
+
+**Earlier, in 1.17:** for maths, science and programming units: Python, JavaScript and Swift cells that run on your Mac (safely kept out of your notes folder), interactive plots, a visual equation editor with numbered equations and references, chemistry and SI-unit formatting, and flashcards from code and equations.
 
 **New in 1.16:** Lectern works with the rest of your Mac: your notes in Spotlight, widgets for cards due, the focus timer, your next class, deadlines and today's plan, Shortcuts and Siri actions, "Add to Lectern" in the Share menu, links that open any page, push-to-talk dictation and voice notes, a morning briefing and an optional menu bar item.
 
@@ -23,6 +25,10 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
 **New in 1.13:** set up a whole unit from its unit guide, see your iLearn deadlines in the Planner, and start a new semester with the new semester wizard.
 
 ## Screenshots
+| Your models, measured | What AI costs, by month |
+| --- | --- |
+| ![Settings → AI: the Claude backup switch off, each Ollama model with its size, speed and summary and flashcard scores, the best model for each task, and Measure All, Check for Updates and Remove Unused Models buttons](screenshots/34-models-on-this-mac.png) | ![The AI usage report: Claude cost, what caching and batches saved, local requests, and spending by unit, feature and model](screenshots/35-usage-report.png) |
+
 | Code, plots and numbered equations in a lab page |
 | --- |
 | ![A lab page with numbered equations, an equation reference, a Python cell with its output and an interactive plot](screenshots/33-code-and-maths.png) |
@@ -80,6 +86,7 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
 | ![Home dashboard](screenshots/1-dashboard.png) | ![Subject home](screenshots/2-subject.png) | ![Flashcard review](screenshots/4-flashcards.png) |
 
 ## Features
+- **AI your way:** choose free local models (Ollama) or Claude for each task; Lectern measures your models and picks the best one for each job, shows where every AI action runs before it starts, learns your style from 👍/👎 ratings, and reports Claude costs by unit and feature.
 - **Maths, science and code:** run Python, JavaScript and Swift cells with ⇧Return (output and matplotlib plots saved in the page; each run is time-limited and can't read your notes folder unless you allow it), plot functions with zoom and pan, edit equations visually with numbering and "Eq. 2" references, turn a screenshot of an equation into LaTeX, get H₂O and SI units formatted for you, and make flashcards from code and equations.
 - **Works with your Mac:** Spotlight finds your pages, headings and flashcards; widgets show cards due, the focus timer (with Start and Pause), your next class, assessment countdowns and today's plan; Shortcuts and Siri can create pages, add flashcards, start the timer and more; "Add to Lectern" in the Share menu files web pages, PDFs, images and text into a unit; lectern:// links open any page or heading.
 - **Dictation and voice notes:** hold Right Option in a page and speak (recognised on your Mac, with punctuation), or record a voice note with its transcript.
@@ -148,7 +155,7 @@ checks its signature, installs it and reopens. You can also turn on automatic in
 
 ## Privacy
 Your notes, flashcards and quizzes stay in your University folder; the search index and page history stay on your Mac.
-**With Claude, only the content used for an AI action is sent to Anthropic, and only when you click it** (for example, a lecture's slides when you click Generate Notes), using your own API key, which is kept in your Keychain. With Ollama on your Mac, nothing leaves your Mac.
+**With Claude, only the content used for an AI action is sent to Anthropic, and only when you click it** (for example, a lecture's slides when you click Generate Notes), using your own API key, which is kept in your Keychain. With Ollama on your Mac, nothing leaves your Mac, and every AI action shows where it will run before it starts; nothing goes to Claude unless you choose Claude for a task or turn on the Claude backup. 👍/👎 ratings stay in the unit's folder and are only shown to local models. Claude costs are recorded on your Mac only. Checking for model updates sends only the model names to Ollama's library.
 Recordings are transcribed on-device, and OCR, read-aloud and semantic search all run on your Mac. Review on Phone only works on your home network, only while you turn it on, with a one-time key. There are no analytics or tracking (an optional, off-by-default count of which features you use stays on your Mac, in Diagnostics). Lecture recordings are made only when you choose Record Lecture, stay in the unit's folder and are transcribed on your Mac; highlights and drawings are saved in a small file beside each PDF. Unit guides are read on your Mac with your local model (or sent to Claude only if you've chosen Claude), and a copy is kept in the unit's folder. The assignment workspace's word counts, clarity suggestions and similarity check run on your Mac; rubric feedback sends your draft, the task and the rubric to your chosen AI only when you click Get Feedback (nothing leaves your Mac with Ollama). Your name goes on a Word cover page only if you type it there. Spotlight's index of your pages stays on your Mac, the widgets and Share menu read a small summary Lectern keeps on your Mac, and dictation is recognised on your Mac. Code cells run only when you click Run, on your Mac. If you connect your iLearn calendar, its private link is kept in your Keychain and Lectern fetches only that calendar from iLearn every few hours while it's open; nothing is sent to iLearn. Lectern also contacts the sites of links you paste, Crossref and Open Library when you look up a DOI or ISBN (only that number is sent), and GitHub to check for updates.
 
 **Academic integrity:** Lectern is for learning. It explains, quizzes and gives feedback, but won't write your assessments.

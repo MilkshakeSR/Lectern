@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.18.0</title>
+            <pubDate>Mon, 30 Nov 2026 12:55:11 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>1.18.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.18.0</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.18.0</h2><p>Cheaper, smarter AI: model scores and management, where-it-runs labels, ratings that teach your style, caching, batches and a cost report</p><h3>Added</h3><ul><li>**On your Mac or Claude, before it starts.** Summary Studio, Card Studio, Process Lectures and every AI progress card show where the work runs. With Ollama chosen, nothing goes to Claude unless you choose Claude for a task.</li><li>**Models on this Mac** (Settings → AI): each Ollama model&#x27;s size, speed, and summary and flashcard quality scores from Lectern&#x27;s own benchmarks; the best model for each task; total disk space; Check for Updates and Update; and Remove Unused Models…, which lists the models no task uses (and that haven&#x27;t been used for 30 days) with the space you&#x27;d free, and asks first.</li><li>**Smarter Auto routing.** Auto uses the measured scores (careful work goes to the fastest model close to the best), and if a local model fails it tries another installed model.</li><li>**Teach Lectern your style.** 👍/👎 with a reason on summaries and generated flashcards. Ratings are kept in the unit&#x27;s folder (`_ai-examples.json`), and local models use your liked examples as a style guide for that unit. Show the Effect compares sample cards with and without them.</li><li>**Claude for less.** Repeated parts of requests (instructions, a lecture&#x27;s facts across stages, earlier chat turns) are cached. Process Lectures has Cheaper but slower (batch): Claude work goes through the Message Batches API at half price. Costs now count cache reads and writes, and Settings → AI → Usage → Monthly Report… shows spending by unit, feature and model and what caching and batches saved.</li><li>Tutorial: a new &quot;AI: on your Mac or Claude&quot; chapter.</li></ul><h3>Changed</h3><ul><li>**Claude backup is now off by default.** Earlier versions could fall back to Claude when Ollama wasn&#x27;t running. Now that only happens if you turn on Settings → AI → &quot;Use Claude when Ollama isn&#x27;t available&quot;.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.18.0/Lectern.dmg" length="14524828" type="application/octet-stream" sparkle:edSignature="425NSOkhAsWp8y5bJFM6L3nbblPiFqLYCdsyk1JPcUEkHsVlqmjIwKxqBa236446L5xHiNavhNUIieiS/3/EBg=="/>
+        </item>
+        <item>
             <title>1.17.0</title>
             <pubDate>Mon, 30 Nov 2026 11:41:50 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.16.0</h2><p>Lectern and your Mac: Spotlight, widgets, Shortcuts, Share menu, dictation and more</p><h3>Added</h3><ul><li>**Spotlight.** Your pages, their headings and your flashcards appear in macOS Spotlight; choosing one opens Lectern at that page or heading. Archived units are left out unless you include them (Settings → General).</li><li>**Widgets.** Cards due (with Review), the focus timer (a live countdown with Start and Pause), your next class, assessment countdowns and today&#x27;s plan, for the desktop and Notification Centre.</li><li>**Shortcuts and Siri.** Create a page, append to a page, add a flashcard, start or stop the timer, get cards due or your next deadline, start reviews, summarise a file and open a page, plus Siri phrases.</li><li>**Add to Lectern from the Share menu.** Web pages, PDFs, images and text from any app go into the unit and folder you choose, and can be summarised or turned into flashcards straight away.</li><li>**Links to pages.** lectern:// links open a page or heading, start reviews or the timer, or open the Planner, from Calendar, Notes, Mail, a browser, widgets and notifications. Copy Link to Page in the page and sidebar menus, and Copy Link to Heading in the outline.</li><li>**Dictation.** Hold Right Option in a page and speak; your words go in at the cursor with punctuation, recognised on your Mac, with an optional tidy-up. Voice note blocks record a note with its transcript.</li><li>**Morning briefing.** Today&#x27;s classes, deadlines within a week, cards due, your plan and yesterday&#x27;s focus time, on Home and as an optional notification at a time you choose.</li><li>**Menu bar.** An optional Lectern item with the timer, cards due, what&#x27;s due next and Quick Capture.</li><li>Tutorial: a new &quot;Lectern and your Mac&quot; chapter.</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.16.0/Lectern.dmg" length="13720733" type="application/octet-stream" sparkle:edSignature="JQFWRzgS44TSSJySusP28vH5gLt0jP//srtIkBeSyM2FfXtntiREIoUNeRc6UyFC93gZ3GCLqZe9e/hacEH8BQ=="/>
-        </item>
-        <item>
-            <title>1.15.1</title>
-            <pubDate>Mon, 30 Nov 2026 00:48:20 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>1.15.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.15.1</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.15.1</h2><p>Fixes a page that could show blank after moving between pages</p><h3>Fixed</h3><ul><li>A page could show an empty text area after moving between pages until something made it redraw; the editor now always returns to the page on screen (BUG-032).</li><li>New README screenshots of the assignment workspace.</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.15.1/Lectern.dmg" length="13088494" type="application/octet-stream" sparkle:edSignature="Ur+M+5HZc4fSctXJQqtAcV6UorRgBv+BkPgmrqKMRaO8TkhhDPzNrMj/b2YCOFd4PFJtf7FEiN8exQ1sIErCCQ=="/>
         </item>
     </channel>
 </rss>
