@@ -12,7 +12,13 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
   </a>
 </p>
 
-**New in 1.31:** accessibility and comfort. **Reading comfort** is one set of settings for pages, summaries and cards, on your Mac, iPhone and iPad: a dyslexia-friendly font, line and letter spacing, a reading ruler or line focus, and six page colours including a soft, low-contrast grey. **Interface text size** makes everything in the Mac app bigger, up to 150%. **Distraction-free study** (Focus Mode, ⇧⌘↩) leaves only the page or the review on screen and holds Lectern's notifications, and **Resume Where You Left Off** brings you back to the same spot or the same card; a Focus filter or your own shortcuts can quieten your other apps too. And every screen, even the graph, works from the **keyboard** alone, with clearer names for VoiceOver and bigger text on the phone.
+**New in 1.32:** polish. **The tour** now follows a semester, from setting up a unit to exam week, and most steps have a Show Me button that does the step for you. **Getting Started** is five short pages on what Lectern does, choosing AI on your Mac or Claude, and where to find things. Pages have the **same right-click menu** in search, the Planner, Home and unit pages, and long names are no longer cut short in the Planner's month or the Command Palette. How it all got here, with before and after speeds: **[the roadmap, finished](https://milkshakesr.com/projects/lectern/roadmap/)**.
+
+| Getting Started | The Planner's month |
+| --- | --- |
+| ![Getting Started: what's where in Lectern, in four short groups](screenshots/78-getting-started.png) | ![The Planner's month view, with long entries shown in full](screenshots/79-planner-month.png) |
+
+**Earlier, in 1.31:** accessibility and comfort. **Reading comfort** is one set of settings for pages, summaries and cards, on your Mac, iPhone and iPad: a dyslexia-friendly font, line and letter spacing, a reading ruler or line focus, and six page colours including a soft, low-contrast grey. **Interface text size** makes everything in the Mac app bigger, up to 150%. **Distraction-free study** (Focus Mode, ⇧⌘↩) leaves only the page or the review on screen and holds Lectern's notifications, and **Resume Where You Left Off** brings you back to the same spot or the same card; a Focus filter or your own shortcuts can quieten your other apps too. And every screen, even the graph, works from the **keyboard** alone, with clearer names for VoiceOver and bigger text on the phone.
 
 | Reading comfort | Distraction-free study |
 | --- | --- |
