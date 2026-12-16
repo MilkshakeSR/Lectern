@@ -12,7 +12,13 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
   </a>
 </p>
 
-**New in 1.32:** polish. **The tour** now follows a semester, from setting up a unit to exam week, and most steps have a Show Me button that does the step for you. **Getting Started** is five short pages on what Lectern does, choosing AI on your Mac or Claude, and where to find things. Pages have the **same right-click menu** in search, the Planner, Home and unit pages, and long names are no longer cut short in the Planner's month or the Command Palette. How it all got here, with before and after speeds: **[the roadmap, finished](https://milkshakesr.com/projects/lectern/roadmap/)**.
+**New in 1.33:** windows that fit your screen. Lectern's windows open inside your screen, come back when you unplug a display, and the green button fills the screen without going under the Dock. It **works in half a screen** beside your slides: the sidebar becomes a strip of icons and then tucks away, side panels float over the page, and nothing overlaps or is cut off, on iPhone and iPad too.
+
+| The icon sidebar | Half a 13-inch screen |
+| --- | --- |
+| ![A unit's flashcards in a medium window, with the sidebar shown as a strip of icons](screenshots/80-icon-sidebar.png) | ![A lecture page in half a 13-inch screen, with the flashcards panel floating over the page](screenshots/81-half-screen.png) |
+
+**Earlier, in 1.32:** polish. **The tour** now follows a semester, from setting up a unit to exam week, and most steps have a Show Me button that does the step for you. **Getting Started** is five short pages on what Lectern does, choosing AI on your Mac or Claude, and where to find things. Pages have the **same right-click menu** in search, the Planner, Home and unit pages, and long names are no longer cut short in the Planner's month or the Command Palette. How it all got here, with before and after speeds: **[the roadmap, finished](https://milkshakesr.com/projects/lectern/roadmap/)**.
 
 | Getting Started | The Planner's month |
 | --- | --- |
