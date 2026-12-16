@@ -12,7 +12,13 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
   </a>
 </p>
 
-**New in 1.33:** windows that fit your screen. Lectern's windows open inside your screen, come back when you unplug a display, and the green button fills the screen without going under the Dock. It **works in half a screen** beside your slides: the sidebar becomes a strip of icons and then tucks away, side panels float over the page, and nothing overlaps or is cut off, on iPhone and iPad too.
+**New in 1.34:** the Tutorial Library. **44 short tutorials**, 1 to 4 minutes each, cover every part of Lectern, in **Settings → Tutorials**: search them, see which you've done (with the date) and retake any whenever you like, with **Recommended for you** suggesting ones for parts you haven't used yet. The full tour is now all of them in order, and **Quick Start** takes about 3 minutes. A **?** in a panel's header, **Learn About This** in right-click menus and **"Tutorial: …"** in the command palette start the tutorial for what you're looking at. On **iPhone and iPad**, the gear on Today opens Settings with touch tutorials whose Show Me takes you to the screen.
+
+| The Tutorial Library | A tutorial step |
+| --- | --- |
+| ![Settings → Tutorials: the Full Tour and Quick Start buttons, Recommended for you, and tutorials grouped by topic with their length and a tick when done](screenshots/82-tutorial-library.png) | ![A tutorial step on a lecture page, pointing at the flashcards button, with Back, Show Me and Next](screenshots/83-tutorial-step.png) |
+
+**Earlier, in 1.33:** windows that fit your screen. Lectern's windows open inside your screen, come back when you unplug a display, and the green button fills the screen without going under the Dock. It **works in half a screen** beside your slides: the sidebar becomes a strip of icons and then tucks away, side panels float over the page, and nothing overlaps or is cut off, on iPhone and iPad too.
 
 | The icon sidebar | Half a 13-inch screen |
 | --- | --- |
@@ -286,7 +292,7 @@ Recordings are transcribed on-device, and OCR, read-aloud and semantic search al
 
 **Academic integrity:** Lectern is for learning. It explains, quizzes and gives feedback, but won't write your assessments.
 
-Where you left off (the page, the spot and an unfinished review), your text size and your reading settings are kept on each device. The optional focus shortcuts are your own, run by macOS by name.
+Where you left off (the page, the spot and an unfinished review), your text size and your reading settings are kept on each device. So are which tutorials you've done and, to recommend tutorials, how often you open each part of Lectern (only counts, never synced or sent; Settings → Tutorials turns it off and deletes them). The optional focus shortcuts are your own, run by macOS by name.
 
 ## Report a problem
 Choose **Help → Report a Problem…** in Lectern. It saves a diagnostics file to your Desktop (versions, settings and the
