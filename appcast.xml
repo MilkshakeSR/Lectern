@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.39.0</title>
+            <pubDate>Sun, 20 Dec 2026 10:55:39 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>1.39.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.39.0</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.39.0</h2><p>Databases: edit inside the page, undo and redo, relations, rollups and formulas</p><h3>Added</h3><ul><li>Databases inside a page are fully editable there: edit cells, add and delete rows, add, rename, retype, move and remove columns, switch between Table and Board, filter, sort, drag cards (or move them with the keyboard). Its name opens it full size.</li><li>Undo and redo for databases (⌘Z / ⇧⌘Z and the Edit menu): cell edits, column changes, new and deleted rows and board card moves, in the page and full size. Deleted rows go to Recently Deleted. With the cursor in the page&#x27;s text, ⌘Z still undoes typing.</li><li>Relation columns: link rows to rows of another database (or the same one) with a searchable picker; linked rows show as chips that open them. Optional two-way relations keep a matching column in the other database in step. Links are kept in the row&#x27;s page as readable `[[links]]` and follow a renamed row.</li><li>Rollup columns: a count, sum, average, smallest, largest, earliest or latest date, % ticked or list of a property from the linked rows.</li><li>Formula columns: a small, safe formula language (arithmetic, comparisons, if/and/or/not, text, number and date functions, prop(&quot;Name&quot;)) with no access to files or the network, and an editor with suggestions, a live preview and plain-English errors.</li></ul><h3>Fixed</h3><ul><li>Renaming a page now also updates database relations that link to it.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.39.0/Lectern.dmg" length="19453213" type="application/octet-stream" sparkle:edSignature="DVbo6e7/feJGqFTbIiY3vs2jcIOQV9eabzlwv20upvHEUGekKHDNlJf+EAuzMSUNoyRt40yjLx4QsLJUZHIECw=="/>
+        </item>
+        <item>
             <title>1.38.1</title>
             <pubDate>Sun, 20 Dec 2026 00:51:12 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.38.0</h2><p>A fresh, modern look: new themes, a redesigned Home, a templates gallery, and a Coming from Notion start</p><h3>Added</h3><ul><li>**Themes:** Paper (a warm off-white) and Midnight (a deep blue-black) join Light and Dark, with an accent colour picker, in Settings → Appearance. Pages, cards and panels follow the theme.</li><li>**A new Home:** today&#x27;s classes and deadlines, cards due with Start, a focus timer card, Favourites and recent pages with their icons, in an even card grid. **Customise Home** (the sliders at the top right) hides cards.</li><li>**Templates gallery** (File → New Page from Template…, ⌥⌘N): Lecture Notes (Cornell), Weekly Planner, Essay Planner, Exam Revision Hub and an Assignment Tracker database, each with a preview.</li><li>**Coming from Notion?** in Help and on the first Getting Started screen: how Notion maps to Lectern, with Import from Notion….</li><li>A “Themes, Home and templates” tutorial (4 steps) and What&#x27;s New.</li></ul><h3>Changed</h3><ul><li>A cleaner, warmer look: one type scale, softer cards with one corner radius, a hairline border and a soft shadow, and a short fade in on Home (none with Reduce Motion).</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.38.0/Lectern.dmg" length="19180061" type="application/octet-stream" sparkle:edSignature="VWb3/A77zNPG61d3rUKklkUIYDIL8by9Cps8X3wmHSUsp+4EkT34F3f7EDsnTYzJigwN+m8XCegEbCayxUUxBA=="/>
-        </item>
-        <item>
-            <title>1.37.0</title>
-            <pubDate>Sat, 19 Dec 2026 10:30:07 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>42</sparkle:version>
-            <sparkle:shortVersionString>1.37.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.37.0</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.37.0</h2><p>Google Drive: connect your account, import files and Google Docs/Slides, and save exports to Drive</p><h3>Added</h3><ul><li>**Google Drive:** Settings → Connections → Connect Google Account (OAuth 2.0 with PKCE in the system sign-in sheet), showing the connected account, and Disconnect (revokes the sign-in at Google and deletes it from the Keychain). Sign-ins are refreshed automatically; an expired one shows Reconnect.</li><li>**Import from Google Drive** (File → Import from Google Drive…): My Drive folders, Recent and Search. PDFs, PowerPoint and Word files are downloaded, and Google Docs and Slides are exported to PDF; each becomes a lecture page in the chosen unit or folder through the normal import, so Generate Notes, Summarise, flashcards and Study Packs work as usual. The attachment remembers its Drive source (Open in Drive in its menu).</li><li>**Save to Google Drive:** “Also save to Google Drive” in the PDF export sheet and the Word save panels (pages and assignments), into a Drive folder you choose or a “Lectern exports” folder Lectern makes.</li><li>A “Google Drive” tutorial (3 steps) and What&#x27;s New.</li></ul><h3>Privacy</h3><ul><li>Google Drive is used only if you connect it: Lectern lists your Drive only while you browse it to import, downloads only the files you choose, and uploads only exports you choose to save there. Scopes: drive.readonly (browse and import) and drive.file (files Lectern adds). Sign-in tokens are kept only in the Keychain.</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.37.0/Lectern.dmg" length="19038132" type="application/octet-stream" sparkle:edSignature="w26EVeI8HMHn9fAVVKLBlnjFId6sov7dk7JAC973qDxIqjQbq6RYjHFYMuxFnRBPTH9Sr4g4QG8uipDxuCoSDw=="/>
         </item>
     </channel>
 </rss>

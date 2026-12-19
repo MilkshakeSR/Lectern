@@ -12,7 +12,11 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
   </a>
 </p>
 
-**New in 1.38:** a fresh, warmer look. Softer cards, a cleaner type scale and two new themes, **Paper** (a warm off-white) and **Midnight** (a deep blue-black), with an **accent colour** of your choice. **Home** is redesigned: today's classes and deadlines, cards due, the focus timer, Favourites and recent pages, and **Customise Home** hides what you don't need. A **templates gallery** (File → New Page from Template…) has Cornell lecture notes, a weekly planner, an essay planner, an exam revision hub and an assignment tracker database, each with a preview. New to Lectern from Notion? **Help → Coming from Notion?** shows how everything maps, and imports your Notion export.
+**New in 1.39:** databases you edit **right in the page**. A database in a page is now the whole table or board: type into cells, add rows and columns, drag cards, filter, sort and switch views where it is. **⌘Z undoes** any change (and ⇧⌘Z redoes it). **Relations** link rows to another database (two-way if you like), **rollups** count, sum or average what they link to, and **formulas** work out values such as *if(prop("Mark") >= 50, "Pass", "Fail")*, with suggestions, a live preview and plain-English errors. Formulas only see the row, never your files or the internet.
+
+![An Assessment plan page with an Assessments table inside it: status, due dates, weights and marks, linked readings as chips, pages to read and % read from the readings, and a formula showing what each assessment counts for](screenshots/90-database-inline.png)
+
+**Earlier, in 1.38:** a fresh, warmer look. Softer cards, a cleaner type scale and two new themes, **Paper** (a warm off-white) and **Midnight** (a deep blue-black), with an **accent colour** of your choice. **Home** is redesigned: today's classes and deadlines, cards due, the focus timer, Favourites and recent pages, and **Customise Home** hides what you don't need. A **templates gallery** (File → New Page from Template…) has Cornell lecture notes, a weekly planner, an essay planner, an exam revision hub and an assignment tracker database, each with a preview. New to Lectern from Notion? **Help → Coming from Notion?** shows how everything maps, and imports your Notion export.
 
 | | |
 |---|---|
