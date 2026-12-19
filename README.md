@@ -12,7 +12,13 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
   </a>
 </p>
 
-**New in 1.37:** **Google Drive**. Connect your Google account in Settings → Connections, then **File → Import from Google Drive…** shows My Drive, Recent and Search: tick PDFs, PowerPoint and Word files, or Google Docs and Slides (brought in as PDFs), and each becomes a lecture page ready for Generate Notes, Summarise, flashcards and Study Packs, with **Open in Drive** in its menu. When you export a PDF or Word document, tick **Also save to Google Drive** to put a copy in a Drive folder you choose.
+**New in 1.38:** a fresh, warmer look. Softer cards, a cleaner type scale and two new themes, **Paper** (a warm off-white) and **Midnight** (a deep blue-black), with an **accent colour** of your choice. **Home** is redesigned: today's classes and deadlines, cards due, the focus timer, Favourites and recent pages, and **Customise Home** hides what you don't need. A **templates gallery** (File → New Page from Template…) has Cornell lecture notes, a weekly planner, an essay planner, an exam revision hub and an assignment tracker database, each with a preview. New to Lectern from Notion? **Help → Coming from Notion?** shows how everything maps, and imports your Notion export.
+
+| | |
+|---|---|
+| ![Home in the Paper theme: a greeting, the morning briefing, today's classes, cards due, the focus timer and today's study plan as cards](screenshots/88-home-paper.png) | ![The templates gallery: student templates on the left, a preview of Cornell lecture notes on the right, and Use Template](screenshots/89-templates.png) |
+
+**Earlier, in 1.37:** **Google Drive**. Connect your Google account in Settings → Connections, then **File → Import from Google Drive…** shows My Drive, Recent and Search: tick PDFs, PowerPoint and Word files, or Google Docs and Slides (brought in as PDFs), and each becomes a lecture page ready for Generate Notes, Summarise, flashcards and Study Packs, with **Open in Drive** in its menu. When you export a PDF or Word document, tick **Also save to Google Drive** to put a copy in a Drive folder you choose.
 
 ![Import from Google Drive: My Drive with folders, Google Slides, a Google Doc, a PDF, PowerPoint and Word files to tick, and the unit's Lectures folder to import into](screenshots/87-drive-import.png)
 
