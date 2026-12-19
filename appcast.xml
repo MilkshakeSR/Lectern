@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.38.1</title>
+            <pubDate>Sun, 20 Dec 2026 00:51:12 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>44</sparkle:version>
+            <sparkle:shortVersionString>1.38.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.38.1</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.38.1</h2><p>Quality release: full audit, accessibility fixes and bug fixes</p><h3>Fixed</h3><ul><li>Lectern could quit while its window was being resized or zoomed, when the sidebar switched between the full list and the column of icons.</li><li>On iPhone, two quick reviews could be saved in the wrong order, or one counted twice. Review times are now kept to fractions of a second (older review files still read).</li><li>Google Drive: when a sign-in ends without connecting, Lectern now says why, including when another browser didn&#x27;t hand Google&#x27;s answer back (try again, or make Safari the default just while you connect) and when Google refused an account that isn&#x27;t on the project&#x27;s Test users list.</li><li>With bigger text, the window can again be made small enough for a 1280×800 screen (its bottom edge could sit under the Dock).</li><li>Pasting a picture into Quick Capture no longer freezes the window while its text is read.</li><li>VoiceOver on databases: board columns say &quot;1 card&quot; once, dates are read as dates, empty dates say which column they&#x27;re in, and cards can be moved to another column from VoiceOver&#x27;s Actions.</li><li>The templates gallery highlights the template it&#x27;s previewing, so the arrow keys start from it.</li><li>The demo slides and Export Subject&#x27;s PDF use a font that reads back correctly (no more font warnings in the log).</li></ul><h3>Changed</h3><ul><li>The command palette offers Import from Notion…, Import from Google Drive…, Coming from Notion?, New Page from Template… and each database.</li><li>The audit checks the database, Notion import, Drive import, templates gallery and Coming from Notion? screens by keyboard and with VoiceOver.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.38.1/Lectern.dmg" length="19199966" type="application/octet-stream" sparkle:edSignature="qke8X/tshTusqRAqzu7+J+Meb8WjWKcfI0Nnfo6bs0AchQhLU4pIMiAhP7x6440vxl1OK8S440IKKeWmvhd3CA=="/>
+        </item>
+        <item>
             <title>1.38.0</title>
             <pubDate>Sat, 19 Dec 2026 12:49:03 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.37.0</h2><p>Google Drive: connect your account, import files and Google Docs/Slides, and save exports to Drive</p><h3>Added</h3><ul><li>**Google Drive:** Settings → Connections → Connect Google Account (OAuth 2.0 with PKCE in the system sign-in sheet), showing the connected account, and Disconnect (revokes the sign-in at Google and deletes it from the Keychain). Sign-ins are refreshed automatically; an expired one shows Reconnect.</li><li>**Import from Google Drive** (File → Import from Google Drive…): My Drive folders, Recent and Search. PDFs, PowerPoint and Word files are downloaded, and Google Docs and Slides are exported to PDF; each becomes a lecture page in the chosen unit or folder through the normal import, so Generate Notes, Summarise, flashcards and Study Packs work as usual. The attachment remembers its Drive source (Open in Drive in its menu).</li><li>**Save to Google Drive:** “Also save to Google Drive” in the PDF export sheet and the Word save panels (pages and assignments), into a Drive folder you choose or a “Lectern exports” folder Lectern makes.</li><li>A “Google Drive” tutorial (3 steps) and What&#x27;s New.</li></ul><h3>Privacy</h3><ul><li>Google Drive is used only if you connect it: Lectern lists your Drive only while you browse it to import, downloads only the files you choose, and uploads only exports you choose to save there. Scopes: drive.readonly (browse and import) and drive.file (files Lectern adds). Sign-in tokens are kept only in the Keychain.</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.37.0/Lectern.dmg" length="19038132" type="application/octet-stream" sparkle:edSignature="w26EVeI8HMHn9fAVVKLBlnjFId6sov7dk7JAC973qDxIqjQbq6RYjHFYMuxFnRBPTH9Sr4g4QG8uipDxuCoSDw=="/>
-        </item>
-        <item>
-            <title>1.36.0</title>
-            <pubDate>Fri, 18 Dec 2026 23:46:50 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>41</sparkle:version>
-            <sparkle:shortVersionString>1.36.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.36.0</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.36.0</h2><p>Databases (table and board views) and import from Notion</p><h3>Added</h3><ul><li>**Databases:** type / and choose Database: table or Database: board. A database is a folder of normal pages (their values in front matter) with a small `_database.json` for its columns and views, so it stays readable outside Lectern. Columns: title, text, number, select, multi-select, status, date, checkbox and URL. Table view edits cells in place; Board view groups by status or a select column and moves cards by dragging. Each view has its own filter and sort. Rows open as full pages.</li><li>**Import from Notion** (Study → Import from Notion…): a Notion “Markdown &amp; CSV” export zip becomes Lectern pages and databases, with a preview first and a report of anything left out.</li><li>A “Databases and Notion import” tutorial (6 steps) and What&#x27;s New.</li></ul><h3>Privacy</h3><ul><li>The Notion export is unpacked and read on this Mac only; nothing is sent anywhere.</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.36.0/Lectern.dmg" length="18801244" type="application/octet-stream" sparkle:edSignature="OS3W6F98jx872VhsVCtWqgmUE4g8PiP0q9SCLil9YaWULld58iN0plSIb7bc2R0VCSvQPnMyH4URkF0MAIZeAA=="/>
         </item>
     </channel>
 </rss>
