@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.40.0</title>
+            <pubDate>Sun, 20 Dec 2026 11:53:54 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>46</sparkle:version>
+            <sparkle:shortVersionString>1.40.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.40.0</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.40.0</h2><p>Calendar, timeline and gallery views, assessment and reading-list trackers, and shareable templates</p><h3>Added</h3><ul><li>Calendar view for databases: rows on a month or week by a date you choose. Drag a row to another day to change its date, or click + on a day to add a row there.</li><li>Timeline view: bars from a start date to an end date, zoomed to a week, month or semester. Drag a bar to move it, or its right edge to change the end date.</li><li>Gallery view: cards with a cover (the page&#x27;s cover, its first image or an attached image) and the properties you choose.</li><li>Each new view keeps its own filters and sort, works inside a page as well as full size, and every change can be undone.</li><li>Assessment tracker (templates gallery and /): a row for each of the unit&#x27;s assessments with weight, due date, status, mark and readiness, linked to its Assessment page and kept in step with Grades and the Planner both ways.</li><li>Reading list: a row for each of the unit&#x27;s readings and references, with status, authors, year, the citation in your chosen style and notes; status, authors and year follow the reading&#x27;s page.</li><li>Save any database as a template (with or without its rows), from its Template menu.</li><li>Template files: Export… and Import… in the templates gallery save and add .lecterntemplate files, and double-clicking one adds it. Page and database templates both work.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.40.0/Lectern.dmg" length="19745283" type="application/octet-stream" sparkle:edSignature="LnbkYdFumSDg9JHz+7TFAuWEKvpbPXpHm5a9YxxwItPLY/qYkXFEjEeipUe1aGrc/UfMd/dX3lIy1+uOpFmmCA=="/>
+        </item>
+        <item>
             <title>1.39.0</title>
             <pubDate>Sun, 20 Dec 2026 10:55:39 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.38.1</h2><p>Quality release: full audit, accessibility fixes and bug fixes</p><h3>Fixed</h3><ul><li>Lectern could quit while its window was being resized or zoomed, when the sidebar switched between the full list and the column of icons.</li><li>On iPhone, two quick reviews could be saved in the wrong order, or one counted twice. Review times are now kept to fractions of a second (older review files still read).</li><li>Google Drive: when a sign-in ends without connecting, Lectern now says why, including when another browser didn&#x27;t hand Google&#x27;s answer back (try again, or make Safari the default just while you connect) and when Google refused an account that isn&#x27;t on the project&#x27;s Test users list.</li><li>With bigger text, the window can again be made small enough for a 1280×800 screen (its bottom edge could sit under the Dock).</li><li>Pasting a picture into Quick Capture no longer freezes the window while its text is read.</li><li>VoiceOver on databases: board columns say &quot;1 card&quot; once, dates are read as dates, empty dates say which column they&#x27;re in, and cards can be moved to another column from VoiceOver&#x27;s Actions.</li><li>The templates gallery highlights the template it&#x27;s previewing, so the arrow keys start from it.</li><li>The demo slides and Export Subject&#x27;s PDF use a font that reads back correctly (no more font warnings in the log).</li></ul><h3>Changed</h3><ul><li>The command palette offers Import from Notion…, Import from Google Drive…, Coming from Notion?, New Page from Template… and each database.</li><li>The audit checks the database, Notion import, Drive import, templates gallery and Coming from Notion? screens by keyboard and with VoiceOver.</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.38.1/Lectern.dmg" length="19199966" type="application/octet-stream" sparkle:edSignature="qke8X/tshTusqRAqzu7+J+Meb8WjWKcfI0Nnfo6bs0AchQhLU4pIMiAhP7x6440vxl1OK8S440IKKeWmvhd3CA=="/>
-        </item>
-        <item>
-            <title>1.38.0</title>
-            <pubDate>Sat, 19 Dec 2026 12:49:03 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>43</sparkle:version>
-            <sparkle:shortVersionString>1.38.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.38.0</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.38.0</h2><p>A fresh, modern look: new themes, a redesigned Home, a templates gallery, and a Coming from Notion start</p><h3>Added</h3><ul><li>**Themes:** Paper (a warm off-white) and Midnight (a deep blue-black) join Light and Dark, with an accent colour picker, in Settings → Appearance. Pages, cards and panels follow the theme.</li><li>**A new Home:** today&#x27;s classes and deadlines, cards due with Start, a focus timer card, Favourites and recent pages with their icons, in an even card grid. **Customise Home** (the sliders at the top right) hides cards.</li><li>**Templates gallery** (File → New Page from Template…, ⌥⌘N): Lecture Notes (Cornell), Weekly Planner, Essay Planner, Exam Revision Hub and an Assignment Tracker database, each with a preview.</li><li>**Coming from Notion?** in Help and on the first Getting Started screen: how Notion maps to Lectern, with Import from Notion….</li><li>A “Themes, Home and templates” tutorial (4 steps) and What&#x27;s New.</li></ul><h3>Changed</h3><ul><li>A cleaner, warmer look: one type scale, softer cards with one corner radius, a hairline border and a soft shadow, and a short fade in on Home (none with Reduce Motion).</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.38.0/Lectern.dmg" length="19180061" type="application/octet-stream" sparkle:edSignature="VWb3/A77zNPG61d3rUKklkUIYDIL8by9Cps8X3wmHSUsp+4EkT34F3f7EDsnTYzJigwN+m8XCegEbCayxUUxBA=="/>
         </item>
     </channel>
 </rss>
