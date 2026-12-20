@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.41.0</title>
+            <pubDate>Sun, 20 Dec 2026 16:46:44 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>47</sparkle:version>
+            <sparkle:shortVersionString>1.41.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.41.0</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.41.0</h2><p>Import straight from Notion, real toggles from Notion exports, and a Lectern vs Notion comparison</p><h3>Added</h3><ul><li>Import straight from Notion: connect Notion in Settings → Connections → Notion with an internal integration token (steps included; the token is kept in your Keychain, and Disconnect removes it), then in Import from Notion choose “Straight from Notion”, search what the integration can see and tick pages and databases. They come in with the same conversion, preview and report as an export zip.</li><li>Toggles and toggle headings from Notion become real Lectern toggles, from an export zip or straight from Notion, including toggles inside toggles.</li><li>Coming from Notion? explains both ways to bring pages in.</li></ul><h3>Fixed</h3><ul><li>A toggle inside a toggle no longer closes the outer toggle early when a page is opened (BUG-152).</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.41.0/Lectern.dmg" length="19889324" type="application/octet-stream" sparkle:edSignature="DMNkRNvMSFFSkYg1e4Hd0YcpjkJzvfyFI06uNoAFWbq8ew2Z7ql+UFXCgfcThGgyl1sia2T5EvjTkTEKGLFmDw=="/>
+        </item>
+        <item>
             <title>1.40.0</title>
             <pubDate>Sun, 20 Dec 2026 11:53:54 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.39.0</h2><p>Databases: edit inside the page, undo and redo, relations, rollups and formulas</p><h3>Added</h3><ul><li>Databases inside a page are fully editable there: edit cells, add and delete rows, add, rename, retype, move and remove columns, switch between Table and Board, filter, sort, drag cards (or move them with the keyboard). Its name opens it full size.</li><li>Undo and redo for databases (⌘Z / ⇧⌘Z and the Edit menu): cell edits, column changes, new and deleted rows and board card moves, in the page and full size. Deleted rows go to Recently Deleted. With the cursor in the page&#x27;s text, ⌘Z still undoes typing.</li><li>Relation columns: link rows to rows of another database (or the same one) with a searchable picker; linked rows show as chips that open them. Optional two-way relations keep a matching column in the other database in step. Links are kept in the row&#x27;s page as readable `[[links]]` and follow a renamed row.</li><li>Rollup columns: a count, sum, average, smallest, largest, earliest or latest date, % ticked or list of a property from the linked rows.</li><li>Formula columns: a small, safe formula language (arithmetic, comparisons, if/and/or/not, text, number and date functions, prop(&quot;Name&quot;)) with no access to files or the network, and an editor with suggestions, a live preview and plain-English errors.</li></ul><h3>Fixed</h3><ul><li>Renaming a page now also updates database relations that link to it.</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.39.0/Lectern.dmg" length="19453213" type="application/octet-stream" sparkle:edSignature="DVbo6e7/feJGqFTbIiY3vs2jcIOQV9eabzlwv20upvHEUGekKHDNlJf+EAuzMSUNoyRt40yjLx4QsLJUZHIECw=="/>
-        </item>
-        <item>
-            <title>1.38.1</title>
-            <pubDate>Sun, 20 Dec 2026 00:51:12 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>44</sparkle:version>
-            <sparkle:shortVersionString>1.38.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.38.1</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.38.1</h2><p>Quality release: full audit, accessibility fixes and bug fixes</p><h3>Fixed</h3><ul><li>Lectern could quit while its window was being resized or zoomed, when the sidebar switched between the full list and the column of icons.</li><li>On iPhone, two quick reviews could be saved in the wrong order, or one counted twice. Review times are now kept to fractions of a second (older review files still read).</li><li>Google Drive: when a sign-in ends without connecting, Lectern now says why, including when another browser didn&#x27;t hand Google&#x27;s answer back (try again, or make Safari the default just while you connect) and when Google refused an account that isn&#x27;t on the project&#x27;s Test users list.</li><li>With bigger text, the window can again be made small enough for a 1280×800 screen (its bottom edge could sit under the Dock).</li><li>Pasting a picture into Quick Capture no longer freezes the window while its text is read.</li><li>VoiceOver on databases: board columns say &quot;1 card&quot; once, dates are read as dates, empty dates say which column they&#x27;re in, and cards can be moved to another column from VoiceOver&#x27;s Actions.</li><li>The templates gallery highlights the template it&#x27;s previewing, so the arrow keys start from it.</li><li>The demo slides and Export Subject&#x27;s PDF use a font that reads back correctly (no more font warnings in the log).</li></ul><h3>Changed</h3><ul><li>The command palette offers Import from Notion…, Import from Google Drive…, Coming from Notion?, New Page from Template… and each database.</li><li>The audit checks the database, Notion import, Drive import, templates gallery and Coming from Notion? screens by keyboard and with VoiceOver.</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.38.1/Lectern.dmg" length="19199966" type="application/octet-stream" sparkle:edSignature="qke8X/tshTusqRAqzu7+J+Meb8WjWKcfI0Nnfo6bs0AchQhLU4pIMiAhP7x6440vxl1OK8S440IKKeWmvhd3CA=="/>
         </item>
     </channel>
 </rss>
