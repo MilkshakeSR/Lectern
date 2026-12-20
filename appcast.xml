@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.42.0</title>
+            <pubDate>Sun, 20 Dec 2026 21:00:24 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>48</sparkle:version>
+            <sparkle:shortVersionString>1.42.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.42.0</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.42.0</h2><p>Google Drive: save into any folder, more than one account, and keep imported files up to date</p><h3>Added</h3><ul><li>Save to Google Drive into any folder: Choose Folder… opens Google Drive&#x27;s own folder picker in your browser, and Lectern remembers the folder (and its account) for the next export.</li><li>More than one Google account: Settings → Connections → Add Another Account…. Choose the account when you import and when you choose where exports go, and reconnect or disconnect each one separately.</li><li>Imported Drive files stay up to date: Lectern checks just those files when it opens and every few hours. A page whose file changed says “The Drive copy has changed: Refresh?”. Refresh brings in the new copy (the old one stays in Page History), lists which slides changed, and offers to update the notes and make flashcards for only those slides. The check can be turned off in Settings → Connections.</li></ul><h3>Changed</h3><ul><li>Import from Google Drive uses Google Drive&#x27;s own file picker in your browser instead of browsing your whole Drive in Lectern.</li><li>Lectern now asks Google only for access to the files and folders you pick (or that it saves), not to read your whole Drive. Your existing sign-in keeps working; the next sign-in asks for the smaller permission.</li></ul><h3>Fixed</h3><ul><li>Clicking a page, subject, flashcard deck or quiz in the sidebar opens it again (since 1.35 the click did nothing; pages still opened from Home, Search and links).</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.42.0/Lectern.dmg" length="19984448" type="application/octet-stream" sparkle:edSignature="lYzADjOAmX2K4maFC2qj2tvCCUySy2A+duUzMFQ+xtcg/aFZCffihpSNmChQY96Xcy828SfEE6PaDYHD4zaZAg=="/>
+        </item>
+        <item>
             <title>1.41.0</title>
             <pubDate>Sun, 20 Dec 2026 16:46:44 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.40.0</h2><p>Calendar, timeline and gallery views, assessment and reading-list trackers, and shareable templates</p><h3>Added</h3><ul><li>Calendar view for databases: rows on a month or week by a date you choose. Drag a row to another day to change its date, or click + on a day to add a row there.</li><li>Timeline view: bars from a start date to an end date, zoomed to a week, month or semester. Drag a bar to move it, or its right edge to change the end date.</li><li>Gallery view: cards with a cover (the page&#x27;s cover, its first image or an attached image) and the properties you choose.</li><li>Each new view keeps its own filters and sort, works inside a page as well as full size, and every change can be undone.</li><li>Assessment tracker (templates gallery and /): a row for each of the unit&#x27;s assessments with weight, due date, status, mark and readiness, linked to its Assessment page and kept in step with Grades and the Planner both ways.</li><li>Reading list: a row for each of the unit&#x27;s readings and references, with status, authors, year, the citation in your chosen style and notes; status, authors and year follow the reading&#x27;s page.</li><li>Save any database as a template (with or without its rows), from its Template menu.</li><li>Template files: Export… and Import… in the templates gallery save and add .lecterntemplate files, and double-clicking one adds it. Page and database templates both work.</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.40.0/Lectern.dmg" length="19745283" type="application/octet-stream" sparkle:edSignature="LnbkYdFumSDg9JHz+7TFAuWEKvpbPXpHm5a9YxxwItPLY/qYkXFEjEeipUe1aGrc/UfMd/dX3lIy1+uOpFmmCA=="/>
-        </item>
-        <item>
-            <title>1.39.0</title>
-            <pubDate>Sun, 20 Dec 2026 10:55:39 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>45</sparkle:version>
-            <sparkle:shortVersionString>1.39.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.39.0</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.39.0</h2><p>Databases: edit inside the page, undo and redo, relations, rollups and formulas</p><h3>Added</h3><ul><li>Databases inside a page are fully editable there: edit cells, add and delete rows, add, rename, retype, move and remove columns, switch between Table and Board, filter, sort, drag cards (or move them with the keyboard). Its name opens it full size.</li><li>Undo and redo for databases (⌘Z / ⇧⌘Z and the Edit menu): cell edits, column changes, new and deleted rows and board card moves, in the page and full size. Deleted rows go to Recently Deleted. With the cursor in the page&#x27;s text, ⌘Z still undoes typing.</li><li>Relation columns: link rows to rows of another database (or the same one) with a searchable picker; linked rows show as chips that open them. Optional two-way relations keep a matching column in the other database in step. Links are kept in the row&#x27;s page as readable `[[links]]` and follow a renamed row.</li><li>Rollup columns: a count, sum, average, smallest, largest, earliest or latest date, % ticked or list of a property from the linked rows.</li><li>Formula columns: a small, safe formula language (arithmetic, comparisons, if/and/or/not, text, number and date functions, prop(&quot;Name&quot;)) with no access to files or the network, and an editor with suggestions, a live preview and plain-English errors.</li></ul><h3>Fixed</h3><ul><li>Renaming a page now also updates database relations that link to it.</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.39.0/Lectern.dmg" length="19453213" type="application/octet-stream" sparkle:edSignature="DVbo6e7/feJGqFTbIiY3vs2jcIOQV9eabzlwv20upvHEUGekKHDNlJf+EAuzMSUNoyRt40yjLx4QsLJUZHIECw=="/>
         </item>
     </channel>
 </rss>
