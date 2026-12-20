@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.43.0</title>
+            <pubDate>Sun, 20 Dec 2026 21:51:50 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>49</sparkle:version>
+            <sparkle:shortVersionString>1.43.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.43.0</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.43.0</h2><p>Google Drive: linked folders that import new slides, and scheduled backups to Drive</p><h3>Added</h3><ul><li>Linked Google Drive folders: in Edit Subject, Link a Drive Folder… links a folder (for example your lecturer&#x27;s shared slides folder) to the unit. Lectern checks it when it opens and every few hours, and handles new and changed files like a watched folder: Ask me (a notification and an Inbox entry with Import), Do it automatically (filed into Lectures with the week from the file name) or Ignore, set for each folder. Each linked folder shows when it was last checked.</li><li>Back up to Google Drive (Settings → Backup, off until you turn it on): the daily backup or the whole University folder as a zip, every day or week, into a Drive folder you choose, keeping the newest few (older ones go to Drive&#x27;s Bin). It runs in the background, only when the Mac is plugged in if you like, with Back Up Now, progress, the last backup&#x27;s time and size, and a notification if a backup fails.</li></ul><h3>Changed</h3><ul><li>Privacy: Lectern lists the files in Drive folders you link to a unit, and uploads backups only when Back up to Google Drive is on.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.43.0/Lectern.dmg" length="20077130" type="application/octet-stream" sparkle:edSignature="/6xo0Z2qsNtlwPHKaabPyRbRWpBihbRneszUbRMSYE9FF2ViteFsNf0p6lchfMVt6E6hnGpjk7D804k+wumsCQ=="/>
+        </item>
+        <item>
             <title>1.42.0</title>
             <pubDate>Sun, 20 Dec 2026 21:00:24 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.41.0</h2><p>Import straight from Notion, real toggles from Notion exports, and a Lectern vs Notion comparison</p><h3>Added</h3><ul><li>Import straight from Notion: connect Notion in Settings → Connections → Notion with an internal integration token (steps included; the token is kept in your Keychain, and Disconnect removes it), then in Import from Notion choose “Straight from Notion”, search what the integration can see and tick pages and databases. They come in with the same conversion, preview and report as an export zip.</li><li>Toggles and toggle headings from Notion become real Lectern toggles, from an export zip or straight from Notion, including toggles inside toggles.</li><li>Coming from Notion? explains both ways to bring pages in.</li></ul><h3>Fixed</h3><ul><li>A toggle inside a toggle no longer closes the outer toggle early when a page is opened (BUG-152).</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.41.0/Lectern.dmg" length="19889324" type="application/octet-stream" sparkle:edSignature="DMNkRNvMSFFSkYg1e4Hd0YcpjkJzvfyFI06uNoAFWbq8ew2Z7ql+UFXCgfcThGgyl1sia2T5EvjTkTEKGLFmDw=="/>
-        </item>
-        <item>
-            <title>1.40.0</title>
-            <pubDate>Sun, 20 Dec 2026 11:53:54 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>46</sparkle:version>
-            <sparkle:shortVersionString>1.40.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.40.0</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.40.0</h2><p>Calendar, timeline and gallery views, assessment and reading-list trackers, and shareable templates</p><h3>Added</h3><ul><li>Calendar view for databases: rows on a month or week by a date you choose. Drag a row to another day to change its date, or click + on a day to add a row there.</li><li>Timeline view: bars from a start date to an end date, zoomed to a week, month or semester. Drag a bar to move it, or its right edge to change the end date.</li><li>Gallery view: cards with a cover (the page&#x27;s cover, its first image or an attached image) and the properties you choose.</li><li>Each new view keeps its own filters and sort, works inside a page as well as full size, and every change can be undone.</li><li>Assessment tracker (templates gallery and /): a row for each of the unit&#x27;s assessments with weight, due date, status, mark and readiness, linked to its Assessment page and kept in step with Grades and the Planner both ways.</li><li>Reading list: a row for each of the unit&#x27;s readings and references, with status, authors, year, the citation in your chosen style and notes; status, authors and year follow the reading&#x27;s page.</li><li>Save any database as a template (with or without its rows), from its Template menu.</li><li>Template files: Export… and Import… in the templates gallery save and add .lecterntemplate files, and double-clicking one adds it. Page and database templates both work.</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.40.0/Lectern.dmg" length="19745283" type="application/octet-stream" sparkle:edSignature="LnbkYdFumSDg9JHz+7TFAuWEKvpbPXpHm5a9YxxwItPLY/qYkXFEjEeipUe1aGrc/UfMd/dX3lIy1+uOpFmmCA=="/>
         </item>
     </channel>
 </rss>
