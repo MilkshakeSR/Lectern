@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.46.0</title>
+            <pubDate>Wed, 23 Dec 2026 23:42:33 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>53</sparkle:version>
+            <sparkle:shortVersionString>1.46.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.46.0</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.46.0</h2><p>Quick capture to any page or database, and publish a page to the web</p><h3>Added</h3><ul><li>Quick Capture (⌃⌥Space, or the menu bar) can add to any page or database, not just the Inbox. “Add to” lists recent places first and searches the rest. In a page, choose the end or a heading; in a database, a capture is a new row with the properties you fill in. It remembers the last place.</li><li>Voice notes in Quick Capture, written out on this Mac and saved with their recording.</li><li>Publish to Web…: put one page, and the pages inside it if you like, on the web as a read-only page with its maths, code, tables and pictures. You see exactly what becomes public and a preview first, and nothing goes online until you confirm. The link is random, isn&#x27;t listed anywhere and asks search engines to stay away. The files are scrambled on GitHub, and the key is only in the link.</li><li>Settings → Sharing lists every page you&#x27;ve published, to copy its link, update it or take it down.</li></ul><h3>Changed</h3><ul><li>The privacy text in About, Settings → Privacy and the README says what publishing does: it makes a page public, and only when you choose it.</li></ul><h3>Fixed</h3><ul><li>Share packs and mini-websites no longer include your private comments on a page&#x27;s text.</li><li>Toggles in exported PDFs, HTML files and mini-websites no longer say “Details” before their title.</li><li>Mini-websites show what&#x27;s inside a toggle when it&#x27;s open, and their tables and code have their borders and background again.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.46.0/Lectern.dmg" length="20615475" type="application/octet-stream" sparkle:edSignature="9T6JU83ADj3rI1wP824He1spcayKqFzF2iY7qNSzG2WrMQeNLxDfrKYWERSsfuA3Lb2yC8wjpu7TVlqnfIoFBQ=="/>
+        </item>
+        <item>
             <title>1.45.0</title>
             <pubDate>Wed, 23 Dec 2026 22:38:54 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.44.0</h2><p>Smoother animations, themes in every window, a covers gallery and five new templates</p><h3>Added</h3><ul><li>Covers gallery: 36 original covers in four groups (gradients, patterns, shapes and a drawing for each kind of subject), Random, and the pictures you&#x27;ve already used in the unit. Reposition now works for Lectern&#x27;s own covers too, by dragging or with a slider.</li><li>Five more templates, each with a preview: Lab Report (replacing Lab Report Planner), Reading Notes, Group Project (with a task board), Semester Planner (a row for each teaching week with its date, and a deadlines database) and Weekly Reflection.</li><li>Short, gentle fades when you open pages and panels and switch views in Settings, the Planner, Insights and databases. With Reduce motion on, they change at once.</li></ul><h3>Changed</h3><ul><li>The Paper and Midnight themes and your accent colour now reach every window, sheet and panel: About, What&#x27;s New, the Feature Guide, the welcome screens, keyboard shortcuts, the menu bar panels and the rest.</li><li>iPhone and iPad show the same cover artwork as the Mac.</li></ul><h3>Fixed</h3><ul><li>In a database&#x27;s Gallery view, a row whose cover is your own picture shows that picture, and one of Lectern&#x27;s covers inside a page shows the real cover instead of a generic gradient.</li><li>An empty date in a database inside a page is blank; it used to show today&#x27;s date.</li><li>Two lines on the first welcome screen are no longer cut off.</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.44.0/Lectern.dmg" length="20275319" type="application/octet-stream" sparkle:edSignature="Hhj2bOFxpo8ysxthe3MfsSUym/EEHRidOtwR0KWrH//BWXdrSq+wAiHW25IpDSy6j0f1i/902D2YTKKaOi1yCw=="/>
-        </item>
-        <item>
-            <title>1.43.1</title>
-            <pubDate>Wed, 23 Dec 2026 20:11:06 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>50</sparkle:version>
-            <sparkle:shortVersionString>1.43.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.43.1</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.43.1</h2><p>Google Drive: linking a folder no longer loads forever if your browser closes</p><h3>Fixed</h3><ul><li>Linking a Google Drive folder (and signing in, picking files or choosing a folder) no longer loads forever if your browser closes before Google answers: Lectern says what happened so you can try again. There&#x27;s now a Cancel button while it waits.</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.43.1/Lectern.dmg" length="20081518" type="application/octet-stream" sparkle:edSignature="lb8kwMbWMvFGWLNA9TLiHvCl/vphtBBJd9Ysk30IE/9jz6aXVuufO6nu8SV7rR7BMa/g0r8X4eUtOtRfQlMsAQ=="/>
         </item>
     </channel>
 </rss>
