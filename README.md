@@ -12,7 +12,13 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
   </a>
 </p>
 
-**New in 1.43:** **Link a Google Drive folder to a unit**, such as your lecturer's shared slides folder, in Edit Subject. Lectern spots new and changed files in it when it opens and every few hours, then asks you (a notification and an Inbox entry), files them into Lectures with the right week, or ignores them: your choice for each folder. And **back up to Google Drive** (Settings → Backup, off until you turn it on): your daily backup or the whole University folder, every day or week, into a Drive folder you choose, keeping the newest few.
+**New in 1.44:** a new look for your pages. A **gallery of 36 original covers** (gradients, patterns, shapes and a drawing for each kind of subject) with **Random**, **Reposition** and your own pictures. **Five more templates**: Lab Report, Reading Notes, **Group Project** with a task board inside the page, **Semester Planner** with a row for each teaching week and a deadlines database, and Weekly Reflection. **Paper, Midnight and your accent colour** now reach every window, and pages, panels and views change with a short, gentle fade (none with Reduce motion on).
+
+| | |
+|---|---|
+| ![The covers gallery: gradients and patterns in groups with their names, a Random button, Your Own Image, Reposition and Remove](screenshots/92-covers.png) | ![A Group Project page made from the template: the team table and a Tasks board with To do, In progress and Done columns, with the assignment panel beside it](screenshots/93-group-project.png) |
+
+**Earlier, in 1.43:** **Link a Google Drive folder to a unit**, such as your lecturer's shared slides folder, in Edit Subject. Lectern spots new and changed files in it when it opens and every few hours, then asks you (a notification and an Inbox entry), files them into Lectures with the right week, or ignores them: your choice for each folder. And **back up to Google Drive** (Settings → Backup, off until you turn it on): your daily backup or the whole University folder, every day or week, into a Drive folder you choose, keeping the newest few.
 
 **Earlier, in 1.42:** Google Drive grows up. **Save exports into any Drive folder** you pick in Google Drive's own picker (Lectern remembers it), connect **more than one Google account** (say, personal and uni), and files you imported from Drive **stay up to date**: when one changes, its page says “The Drive copy has changed: Refresh?”, and Refresh shows which slides changed and can update just those notes and flashcards (the old copy stays in Page History). Lectern now asks Google only for the files you pick, not your whole Drive.
 
