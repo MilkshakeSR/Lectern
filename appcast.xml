@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.43.1</title>
+            <pubDate>Wed, 23 Dec 2026 20:11:06 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>50</sparkle:version>
+            <sparkle:shortVersionString>1.43.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.43.1</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.43.1</h2><p>Google Drive: linking a folder no longer loads forever if your browser closes</p><h3>Fixed</h3><ul><li>Linking a Google Drive folder (and signing in, picking files or choosing a folder) no longer loads forever if your browser closes before Google answers: Lectern says what happened so you can try again. There&#x27;s now a Cancel button while it waits.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.43.1/Lectern.dmg" length="20081518" type="application/octet-stream" sparkle:edSignature="lb8kwMbWMvFGWLNA9TLiHvCl/vphtBBJd9Ysk30IE/9jz6aXVuufO6nu8SV7rR7BMa/g0r8X4eUtOtRfQlMsAQ=="/>
+        </item>
+        <item>
             <title>1.43.0</title>
             <pubDate>Sun, 20 Dec 2026 21:51:50 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.42.0</h2><p>Google Drive: save into any folder, more than one account, and keep imported files up to date</p><h3>Added</h3><ul><li>Save to Google Drive into any folder: Choose Folder… opens Google Drive&#x27;s own folder picker in your browser, and Lectern remembers the folder (and its account) for the next export.</li><li>More than one Google account: Settings → Connections → Add Another Account…. Choose the account when you import and when you choose where exports go, and reconnect or disconnect each one separately.</li><li>Imported Drive files stay up to date: Lectern checks just those files when it opens and every few hours. A page whose file changed says “The Drive copy has changed: Refresh?”. Refresh brings in the new copy (the old one stays in Page History), lists which slides changed, and offers to update the notes and make flashcards for only those slides. The check can be turned off in Settings → Connections.</li></ul><h3>Changed</h3><ul><li>Import from Google Drive uses Google Drive&#x27;s own file picker in your browser instead of browsing your whole Drive in Lectern.</li><li>Lectern now asks Google only for access to the files and folders you pick (or that it saves), not to read your whole Drive. Your existing sign-in keeps working; the next sign-in asks for the smaller permission.</li></ul><h3>Fixed</h3><ul><li>Clicking a page, subject, flashcard deck or quiz in the sidebar opens it again (since 1.35 the click did nothing; pages still opened from Home, Search and links).</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.42.0/Lectern.dmg" length="19984448" type="application/octet-stream" sparkle:edSignature="lYzADjOAmX2K4maFC2qj2tvCCUySy2A+duUzMFQ+xtcg/aFZCffihpSNmChQY96Xcy828SfEE6PaDYHD4zaZAg=="/>
-        </item>
-        <item>
-            <title>1.41.0</title>
-            <pubDate>Sun, 20 Dec 2026 16:46:44 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>47</sparkle:version>
-            <sparkle:shortVersionString>1.41.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.41.0</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.41.0</h2><p>Import straight from Notion, real toggles from Notion exports, and a Lectern vs Notion comparison</p><h3>Added</h3><ul><li>Import straight from Notion: connect Notion in Settings → Connections → Notion with an internal integration token (steps included; the token is kept in your Keychain, and Disconnect removes it), then in Import from Notion choose “Straight from Notion”, search what the integration can see and tick pages and databases. They come in with the same conversion, preview and report as an export zip.</li><li>Toggles and toggle headings from Notion become real Lectern toggles, from an export zip or straight from Notion, including toggles inside toggles.</li><li>Coming from Notion? explains both ways to bring pages in.</li></ul><h3>Fixed</h3><ul><li>A toggle inside a toggle no longer closes the outer toggle early when a page is opened (BUG-152).</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.41.0/Lectern.dmg" length="19889324" type="application/octet-stream" sparkle:edSignature="DMNkRNvMSFFSkYg1e4Hd0YcpjkJzvfyFI06uNoAFWbq8ew2Z7ql+UFXCgfcThGgyl1sia2T5EvjTkTEKGLFmDw=="/>
         </item>
     </channel>
 </rss>
