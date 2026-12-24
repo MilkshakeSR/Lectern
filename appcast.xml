@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.46.2</title>
+            <pubDate>Thu, 24 Dec 2026 12:00:59 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>55</sparkle:version>
+            <sparkle:shortVersionString>1.46.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.46.2</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.46.2</h2><p>Planner and Inbox open from the sidebar again, and layout fixes</p><h3>Fixed</h3><ul><li>Clicking Planner or Inbox in the sidebar opens them again.</li><li>The Graph no longer lays itself out over and over at some window widths, and the tour no longer redraws itself as its bubble moves. macOS can stop an app whose layout never settles.</li><li>A long page title no longer sometimes stays on one line, cut short, after the window becomes narrow.</li><li>If something inside macOS stops Lectern, the reason is now written to Lectern&#x27;s log (~/Library/Logs/Lectern), so it can be traced.</li><li>Lectern&#x27;s log no longer lists the pages you click in the sidebar.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.46.2/Lectern.dmg" length="20636141" type="application/octet-stream" sparkle:edSignature="EzwOvExZUL5Qgbe8o7gFhv/DwKTE9mo6GT+41bl8OGYUPpTqv5KM3oqwMFL3eBJaR+shCdS/ZLQ7SrIefQkVDw=="/>
+        </item>
+        <item>
             <title>1.46.1</title>
             <pubDate>Thu, 24 Dec 2026 04:04:00 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.46.0</h2><p>Quick capture to any page or database, and publish a page to the web</p><h3>Added</h3><ul><li>Quick Capture (⌃⌥Space, or the menu bar) can add to any page or database, not just the Inbox. “Add to” lists recent places first and searches the rest. In a page, choose the end or a heading; in a database, a capture is a new row with the properties you fill in. It remembers the last place.</li><li>Voice notes in Quick Capture, written out on this Mac and saved with their recording.</li><li>Publish to Web…: put one page, and the pages inside it if you like, on the web as a read-only page with its maths, code, tables and pictures. You see exactly what becomes public and a preview first, and nothing goes online until you confirm. The link is random, isn&#x27;t listed anywhere and asks search engines to stay away. The files are scrambled on GitHub, and the key is only in the link.</li><li>Settings → Sharing lists every page you&#x27;ve published, to copy its link, update it or take it down.</li></ul><h3>Changed</h3><ul><li>The privacy text in About, Settings → Privacy and the README says what publishing does: it makes a page public, and only when you choose it.</li></ul><h3>Fixed</h3><ul><li>Share packs and mini-websites no longer include your private comments on a page&#x27;s text.</li><li>Toggles in exported PDFs, HTML files and mini-websites no longer say “Details” before their title.</li><li>Mini-websites show what&#x27;s inside a toggle when it&#x27;s open, and their tables and code have their borders and background again.</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.46.0/Lectern.dmg" length="20615475" type="application/octet-stream" sparkle:edSignature="9T6JU83ADj3rI1wP824He1spcayKqFzF2iY7qNSzG2WrMQeNLxDfrKYWERSsfuA3Lb2yC8wjpu7TVlqnfIoFBQ=="/>
-        </item>
-        <item>
-            <title>1.45.0</title>
-            <pubDate>Wed, 23 Dec 2026 22:38:54 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>52</sparkle:version>
-            <sparkle:shortVersionString>1.45.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.45.0</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.45.0</h2><p>iPhone and iPad: the new look, databases and Google Drive import</p><h3>Added</h3><ul><li>iPhone and iPad: the new look. Light, Dark, Paper and Midnight themes and an accent colour (Settings → Appearance), and a redesigned Today: a greeting, cards due, the focus timer, today&#x27;s classes and plan, pinned pages with your Mac&#x27;s Favourites, recent pages, what&#x27;s coming up and the weekly report, in two columns on iPad.</li><li>iPhone and iPad: the templates gallery. Make a page or a tracker from any of Lectern&#x27;s templates in the unit or folder you choose.</li><li>iPhone and iPad: databases. Edit cells, rename and add rows, drag cards between a board&#x27;s columns, and filter and sort. Calendar, timeline and gallery views are read-only for now. Changes show “Waiting for your Mac” until it adds them, and never replace a value you changed on the Mac first.</li><li>iPhone and iPad: import from Google Drive. Connect your account on the device and bring PDFs, PowerPoint and Word files, Google Docs and Slides into a unit.</li></ul><h3>Changed</h3><ul><li>Databases inside a page open with a tap on iPhone and iPad.</li><li>With a phone or iPad in your folder, your Mac saves your Favourites and your Google client ID (not your sign-in) in the folder&#x27;s hidden `_devices` folder, so those devices can use them.</li></ul><h3>Fixed</h3><ul><li>Imported file names keep hyphens inside words: “Long-term memory.pdf” no longer becomes “Long – term memory”.</li><li>A database could be listed as a plain folder in the sidebar after reopening Lectern, or when iCloud brought its files in separately.</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.45.0/Lectern.dmg" length="20306040" type="application/octet-stream" sparkle:edSignature="72IuG6KQfyPzf9711LP7L4awZhUDEilwO5OC4V4tM3D8PRo6vy4YIQuzIRV5HeIEPSK2s1N0efkvh/02k4WeDw=="/>
         </item>
     </channel>
 </rss>
