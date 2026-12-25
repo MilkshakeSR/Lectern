@@ -1,3 +1,5 @@
+<p align="center"><img src="screenshots/icon.png" alt="The Lectern icon: a white lectern in a spotlight on black" width="128"></p>
+
 <p align="center"><img src="screenshots/3-lecture.png" alt="A Lectern lecture page: structured notes generated from the slides on the left, with the slides beside them on the right" width="900"></p>
 
 # Lectern
@@ -8,11 +10,11 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
 
 <p align="center">
   <a href="https://github.com/MilkshakeSR/Lectern/releases/latest/download/Lectern.dmg">
-    <img src="https://img.shields.io/badge/Download-Lectern%20for%20Mac-7A5AF0?style=for-the-badge&logo=apple&logoColor=white" alt="Download Lectern for Mac" height="56">
+    <img src="https://img.shields.io/badge/Download-Lectern%20for%20Mac-101010?style=for-the-badge&logo=apple&logoColor=white" alt="Download Lectern for Mac" height="56">
   </a>
 </p>
 
-**New in 1.53:** Home starts with **Next**: the one most useful thing to do now, why, and a button that starts it, on your Mac, iPhone, iPad and Apple Watch. Each lecture shows its place, from imported to notes, cards and first review. **Show only what you use** with a switch for each extra part of Lectern, **Settings in six sections**, a three-step welcome, and a steadier window. On macOS 26 or later with Apple Intelligence on, **Apple's free on-device model** can explain or simplify a passage, suggest a title and tags, and make cards from one slide, offline.
+**New in 1.53:** Home starts with **Next**: the one most useful thing to do now, why, and a button that starts it, on your Mac, iPhone, iPad and Apple Watch. Each lecture shows its place, from imported to notes, cards and first review. **Show only what you use** with a switch for each extra part of Lectern, a three-step welcome, and a steadier window. On macOS 26 or later with Apple Intelligence on, **Apple's free on-device model** can explain or simplify a passage, suggest a title and tags, and make cards from one slide, offline.
 
 ![Home: Next suggests reviewing 10 cards, says why and how long it takes, with Start Review, Later and Skip, above today's plan](screenshots/1-dashboard.png)
 

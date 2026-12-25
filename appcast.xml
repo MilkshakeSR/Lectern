@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.53.2</title>
+            <pubDate>Sat, 26 Dec 2026 01:02:22 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>60</sparkle:version>
+            <sparkle:shortVersionString>1.53.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.53.2</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.53.2</h2><p>A new, cleaner Lectern icon</p><h3>Added</h3><ul><li>A new look for the Lectern icon: a lectern in the spotlight, in black and white, on the Mac, iPhone, iPad and Apple Watch, with dark and tinted versions on iPhone and iPad. The menu bar icon matches.</li></ul><h3>Changed</h3><ul><li>Settings lists every page by name on the left again, instead of grouping them into six sections. Everything you&#x27;ve set is kept.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.53.2/Lectern.dmg" length="20396078" type="application/octet-stream" sparkle:edSignature="Vvqn6O/zX7AIt5Pz0Syzr7dNETMpYvF1+n/PXpZb4grejQ9Dg4eP48jeAxIgavzabhEAtsgq3EM7vepu8sbbBA=="/>
+        </item>
+        <item>
             <title>1.53.0</title>
             <pubDate>Fri, 25 Dec 2026 23:29:55 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.47.0</h2><p>Rows, timelines and sheets that ignored a click or Esc now answer, and Lectern reopens after an update</p><h3>Changed</h3><ul><li>One click opens an entry on a database timeline, as it does on a calendar or board. It used to take two.</li><li>Quick Quiz has a Cancel button.</li></ul><h3>Fixed</h3><ul><li>Lectern no longer freezes if macOS gets stuck reading the text in a picture or scanned page. It reads them in the background and stops waiting after 30 seconds.</li><li>If you scroll a page and quickly open another, the other page no longer opens partway down.</li><li>A long page title is no longer cut short for a couple of seconds after the window or a panel changes size.</li><li>The Planner&#x27;s dates are no longer cut short in a smaller window with Tasks open.</li><li>Pages no longer get a sideways scroll bar after the window is made narrower.</li><li>The Planner&#x27;s Day and Week views open near the current time instead of at 7 am.</li><li>Search no longer briefly lists a unit&#x27;s own settings file as if it were a page.</li><li>Rows answer a click anywhere along them, not only on their words: This week&#x27;s lectures on Home, the Graph&#x27;s side panel, the link chooser, cards on boards, New in a database board, the formula list and the formats in Summary Studio.</li><li>New on a database timeline or calendar makes a row for today. It used to make one without a date, which never appeared there. A timeline now also names any rows without a date.</li><li>The name beside a short bar on a timeline can be clicked.</li><li>Esc closes every sheet that has only a Done or Close button.</li><li>If macOS doesn&#x27;t open Lectern again after an update, Lectern now opens itself.</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.47.0/Lectern.dmg" length="20738031" type="application/octet-stream" sparkle:edSignature="ZrZ8kQ9BdKQ+M/oWtHVtE86HdfMvKdXL42X/oiHdnZNBPIDm+rhGzYElTyhE9kD8Du/rbg8+YwM2+NQ2z3QnBw=="/>
-        </item>
-        <item>
-            <title>1.46.2</title>
-            <pubDate>Thu, 24 Dec 2026 12:00:59 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>55</sparkle:version>
-            <sparkle:shortVersionString>1.46.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.46.2</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.46.2</h2><p>Planner and Inbox open from the sidebar again, and layout fixes</p><h3>Fixed</h3><ul><li>Clicking Planner or Inbox in the sidebar opens them again.</li><li>The Graph no longer lays itself out over and over at some window widths, and the tour no longer redraws itself as its bubble moves. macOS can stop an app whose layout never settles.</li><li>A long page title no longer sometimes stays on one line, cut short, after the window becomes narrow.</li><li>If something inside macOS stops Lectern, the reason is now written to Lectern&#x27;s log (~/Library/Logs/Lectern), so it can be traced.</li><li>Lectern&#x27;s log no longer lists the pages you click in the sidebar.</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.46.2/Lectern.dmg" length="20636141" type="application/octet-stream" sparkle:edSignature="EzwOvExZUL5Qgbe8o7gFhv/DwKTE9mo6GT+41bl8OGYUPpTqv5KM3oqwMFL3eBJaR+shCdS/ZLQ7SrIefQkVDw=="/>
         </item>
     </channel>
 </rss>
