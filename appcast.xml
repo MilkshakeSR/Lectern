@@ -3,6 +3,20 @@
     <channel>
         <title>Lectern</title>
         <item>
+            <title>1.47.0</title>
+            <pubDate>Fri, 25 Dec 2026 16:21:54 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Lectern</link>
+            <sparkle:version>56</sparkle:version>
+            <sparkle:shortVersionString>1.47.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.47.0</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Lectern 1.47.0</h2><p>Rows, timelines and sheets that ignored a click or Esc now answer, and Lectern reopens after an update</p><h3>Changed</h3><ul><li>One click opens an entry on a database timeline, as it does on a calendar or board. It used to take two.</li><li>Quick Quiz has a Cancel button.</li></ul><h3>Fixed</h3><ul><li>Lectern no longer freezes if macOS gets stuck reading the text in a picture or scanned page. It reads them in the background and stops waiting after 30 seconds.</li><li>If you scroll a page and quickly open another, the other page no longer opens partway down.</li><li>A long page title is no longer cut short for a couple of seconds after the window or a panel changes size.</li><li>The Planner&#x27;s dates are no longer cut short in a smaller window with Tasks open.</li><li>Pages no longer get a sideways scroll bar after the window is made narrower.</li><li>The Planner&#x27;s Day and Week views open near the current time instead of at 7 am.</li><li>Search no longer briefly lists a unit&#x27;s own settings file as if it were a page.</li><li>Rows answer a click anywhere along them, not only on their words: This week&#x27;s lectures on Home, the Graph&#x27;s side panel, the link chooser, cards on boards, New in a database board, the formula list and the formats in Summary Studio.</li><li>New on a database timeline or calendar makes a row for today. It used to make one without a date, which never appeared there. A timeline now also names any rows without a date.</li><li>The name beside a short bar on a timeline can be clicked.</li><li>Esc closes every sheet that has only a Done or Close button.</li><li>If macOS doesn&#x27;t open Lectern again after an update, Lectern now opens itself.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.47.0/Lectern.dmg" length="20738031" type="application/octet-stream" sparkle:edSignature="ZrZ8kQ9BdKQ+M/oWtHVtE86HdfMvKdXL42X/oiHdnZNBPIDm+rhGzYElTyhE9kD8Du/rbg8+YwM2+NQ2z3QnBw=="/>
+        </item>
+        <item>
             <title>1.46.2</title>
             <pubDate>Thu, 24 Dec 2026 12:00:59 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Lectern</link>
@@ -29,20 +43,6 @@ li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1
 li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
 <body><h2>Lectern 1.46.1</h2><p>Final checks and polish after the databases, Notion, Drive, design and mobile updates</p><h3>Changed</h3><ul><li>What&#x27;s New sums up everything added since 1.38.1: databases, Notion, Google Drive, the new look, iPhone and iPad, Quick Capture and Publish to Web.</li><li>In a small window, a database&#x27;s buttons wrap onto a second line. With many views, its tabs become a menu.</li></ul><h3>Fixed</h3><ul><li>A timeline&#x27;s buttons no longer run off the right of a small window and squeeze the sidebar.</li><li>Change Cover, Reposition and Remove show when you reach them with the keyboard, and VoiceOver can find them.</li><li>Tab no longer gets stuck in the Publish to Web preview, so Publish… and Done can be reached with the keyboard.</li><li>Export Subject shows the whole name of the Google Drive folder and account in a small window.</li><li>On a full-size database timeline, rows can be reached and opened with the keyboard, and Option-arrow keys move them a day (with Shift, change their length). The calendar&#x27;s rows move the same way.</li><li>Lectern no longer keeps a little memory for every page you open.</li><li>The covers gallery grows with larger text.</li><li>VoiceOver reads a calendar inside a page as a list of days, and rollup and formula cells by name and value.</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.46.1/Lectern.dmg" length="20629026" type="application/octet-stream" sparkle:edSignature="42M6hDfdWkG2AMihCXIh9eetcaIq36JdCIdSrQJRM+gOZWECLvqsHHrHxCU2W0GDw2eVAP3glMWcpXMENnvDDA=="/>
-        </item>
-        <item>
-            <title>1.46.0</title>
-            <pubDate>Wed, 23 Dec 2026 23:42:33 +1100</pubDate>
-            <link>https://github.com/MilkshakeSR/Lectern</link>
-            <sparkle:version>53</sparkle:version>
-            <sparkle:shortVersionString>1.46.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Lectern 1.46.0</title>
-<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#7a5af0}
-li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
-<body><h2>Lectern 1.46.0</h2><p>Quick capture to any page or database, and publish a page to the web</p><h3>Added</h3><ul><li>Quick Capture (⌃⌥Space, or the menu bar) can add to any page or database, not just the Inbox. “Add to” lists recent places first and searches the rest. In a page, choose the end or a heading; in a database, a capture is a new row with the properties you fill in. It remembers the last place.</li><li>Voice notes in Quick Capture, written out on this Mac and saved with their recording.</li><li>Publish to Web…: put one page, and the pages inside it if you like, on the web as a read-only page with its maths, code, tables and pictures. You see exactly what becomes public and a preview first, and nothing goes online until you confirm. The link is random, isn&#x27;t listed anywhere and asks search engines to stay away. The files are scrambled on GitHub, and the key is only in the link.</li><li>Settings → Sharing lists every page you&#x27;ve published, to copy its link, update it or take it down.</li></ul><h3>Changed</h3><ul><li>The privacy text in About, Settings → Privacy and the README says what publishing does: it makes a page public, and only when you choose it.</li></ul><h3>Fixed</h3><ul><li>Share packs and mini-websites no longer include your private comments on a page&#x27;s text.</li><li>Toggles in exported PDFs, HTML files and mini-websites no longer say “Details” before their title.</li><li>Mini-websites show what&#x27;s inside a toggle when it&#x27;s open, and their tables and code have their borders and background again.</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/MilkshakeSR/Lectern/releases/download/v1.46.0/Lectern.dmg" length="20615475" type="application/octet-stream" sparkle:edSignature="9T6JU83ADj3rI1wP824He1spcayKqFzF2iY7qNSzG2WrMQeNLxDfrKYWERSsfuA3Lb2yC8wjpu7TVlqnfIoFBQ=="/>
         </item>
     </channel>
 </rss>
