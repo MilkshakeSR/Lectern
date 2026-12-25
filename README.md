@@ -12,7 +12,9 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
   </a>
 </p>
 
-**New in 1.46:** **capture to any page or database**. Quick Capture (⌃⌥Space, from any app) can add to the end of a page, under one of its headings, or as a new database row with its properties, and it now takes **voice notes** as well as text, links and screenshots. And **publish a page to the web**: see exactly what becomes public and a preview, confirm, and share a random link to a read-only page with its maths, code, tables and pictures. Your other pages, flashcards and comments stay private, and Settings → Sharing updates a page or takes it down.
+**New in 1.53:** Home starts with **Next**: the one most useful thing to do now, why, and a button that starts it, on your Mac, iPhone, iPad and Apple Watch. Each lecture shows its place, from imported to notes, cards and first review. **Show only what you use** with a switch for each extra part of Lectern, **Settings in six sections**, a three-step welcome, and a steadier window. On macOS 26 or later with Apple Intelligence on, **Apple's free on-device model** can explain or simplify a passage, suggest a title and tags, and make cards from one slide, offline.
+
+**Earlier, in 1.46:** **capture to any page or database**. Quick Capture (⌃⌥Space, from any app) can add to the end of a page, under one of its headings, or as a new database row with its properties, and it now takes **voice notes** as well as text, links and screenshots. And **publish a page to the web**: see exactly what becomes public and a preview, confirm, and share a random link to a read-only page with its maths, code, tables and pictures. Your other pages, flashcards and comments stay private, and Settings → Sharing updates a page or takes it down.
 
 | | |
 |---|---|
@@ -42,7 +44,7 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
 
 | | |
 |---|---|
-| ![Home in the Paper theme: a greeting, the morning briefing, today's classes, cards due, the focus timer and today's study plan as cards](screenshots/88-home-paper.png) | ![The templates gallery: student templates on the left, a preview of Cornell lecture notes on the right, and Use Template](screenshots/89-templates.png) |
+| ![Home in the Paper theme: a greeting, what to do next, today's classes, the focus timer and today's study plan as cards](screenshots/88-home-paper.png) | ![The templates gallery: student templates on the left, a preview of Cornell lecture notes on the right, and Use Template](screenshots/89-templates.png) |
 
 **Earlier, in 1.37:** **Google Drive**. Connect your Google account in Settings → Connections, then **File → Import from Google Drive…** shows My Drive, Recent and Search: tick PDFs, PowerPoint and Word files, or Google Docs and Slides (brought in as PDFs), and each becomes a lecture page ready for Generate Notes, Summarise, flashcards and Study Packs, with **Open in Drive** in its menu. When you export a PDF or Word document, tick **Also save to Google Drive** to put a copy in a Drive folder you choose.
 
