@@ -6,7 +6,7 @@
 
 **Your whole degree in one calm place.**
 Organise every subject, turn lecture slides into great notes automatically, write your own, study with flashcards
-and quizzes, plan your week and get advice for each subject. Everything is saved as normal files in a folder you choose.
+and quizzes, plan your week and ask an assistant that answers from your own notes. Everything is saved as normal files in a folder you choose.
 
 <p align="center">
   <a href="https://github.com/MilkshakeSR/Lectern/releases/latest/download/Lectern.dmg">
@@ -14,7 +14,13 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
   </a>
 </p>
 
-**New in 1.53:** Home starts with **Next**: the one most useful thing to do now, why, and a button that starts it, on your Mac, iPhone, iPad and Apple Watch. Each lecture shows its place, from imported to notes, cards and first review. **Show only what you use** with a switch for each extra part of Lectern, a three-step welcome, and a steadier window. On macOS 26 or later with Apple Intelligence on, **Apple's free on-device model** can explain or simplify a passage, suggest a title and tags, and make cards from one slide, offline.
+**New in 2.0:** **Atlas**, a study assistant beside your notes. Press ⌘J on a page or a unit and ask. Answers come from your notes and slides first, with links to the exact heading or slide, and anything else is marked "Not from your notes". Ask it to **make** flashcards, a quiz, study sessions or a new section: you see everything first, nothing changes until you say yes, and one Undo takes it back. The **Socratic tutor** and **Explain My Mistake** work in the same panel. Use your own model on this Mac for free, or Claude with your own key. If you also have the [Atlas app](https://github.com/MilkshakeSR/AtlasSRPublic) (2.4 or later), you can carry on a chat there.
+
+| Ask about your lecture | Let it tutor you |
+|---|---|
+| ![Atlas beside a lecture on memory: an answer about chunking with links to slides 4 and 5, and an example marked Not from your notes](screenshots/99-atlas.png) | ![Atlas tutoring on working memory: a question, an answer marked Right, and the next question, with Hint and End with a Summary](screenshots/100-atlas-tutor.png) |
+
+**Earlier, in 1.53:** Home starts with **Next**: the one most useful thing to do now, why, and a button that starts it, on your Mac, iPhone, iPad and Apple Watch. Each lecture shows its place, from imported to notes, cards and first review. **Show only what you use** with a switch for each extra part of Lectern, a three-step welcome, and a steadier window. On macOS 26 or later with Apple Intelligence on, **Apple's free on-device model** can explain or simplify a passage, suggest a title and tags, and make cards from one slide, offline.
 
 ![Home: Next suggests reviewing 10 cards, says why and how long it takes, with Start Review, Later and Skip, above today's plan](screenshots/1-dashboard.png)
 
@@ -298,11 +304,11 @@ and quizzes, plan your week and get advice for each subject. Everything is saved
 - **Slides → notes, any length.** Paste a link to a PDF, PowerPoint, Word file, web page or Google Slides, sign in to iLearn once in Lectern's built-in browser, or just drop the file in. Lectern reads every slide in sections and writes structured notes: an overview, learning objectives, topic notes with clickable **slide citations**, diagrams explained, key terms, a summary, likely exam questions and things to ask your lecturer. A coverage report shows every slide was covered, and lists any that weren't. It runs in the background and can resume if it's interrupted.
 - **Claude or free local models.** Use your own Claude key, or Ollama on your Mac. The Model advisor recommends the best installed model for your Mac, and you can choose a different model for each task.
 - **Slides beside your notes.** Click a slide to see which notes came from it, or click a citation to jump to the slide.
-- **An editor like Notion and Google Docs.** Select text for a formatting menu (type, size, colour, highlight, alignment, links, AI). A full formatting toolbar one click away (hidden for a clean page), an outline, find and replace, Australian English spelling that knows your key terms, snippets, key-term autocomplete, word goals, two pages side by side, drag handles on every block, and a “/” menu with tables, toggles, callouts, columns, code, maths (KaTeX), dates and a table of contents. Pages stay Markdown, so they open in any editor.
+- **An editor like Notion and Google Docs.** Select text for a formatting menu (type, size, colour, highlight, alignment, links, Ask Atlas). A full formatting toolbar one click away (hidden for a clean page), an outline, find and replace, Australian English spelling that knows your key terms, snippets, key-term autocomplete, word goals, two pages side by side, drag handles on every block, and a “/” menu with tables, toggles, callouts, columns, code, maths (KaTeX), dates and a table of contents. Pages stay Markdown, so they open in any editor.
 - **Your files and your order.** A paperclip on every page lists everything added to it, and you can drag pages, lectures and quizzes into any order. New ones go to the bottom of the folder.
 - **Flashcards that stick.** Rich-text basic, reversible, cloze and image-occlusion cards scheduled with **FSRS**, the modern spaced-repetition algorithm. Every page has its own cards beside your notes, and each subject shows them all by folder, with strength, due counts and “Study selected”. Daily reviews, cram and weak-card modes, stats, CSV and Anki export.
 - **Quizzes and practice exams** from any page, folder or subject, with written answers marked against your notes.
-- **Study Coach** for every subject: what to focus on this week, weak topics, how to prepare for the next assessment, techniques that work, and “Plan my week”. **Ask about this subject** answers from your own notes and slides, with sources.
+- **Atlas, a study assistant** beside every page and unit (⌘J): answers from your own notes and slides with links to check, makes cards, quizzes and plans once you say yes, and tutors you with questions. It gives feedback on assessments but won't write them.
 - **A planner built for semesters.** Week numbers (Macquarie's dates built in), your class timetable with .ics import, tasks with natural-language quick add, assessment milestones, **Plan My Week**, an “I'm behind” catch-up, exam revision plans, Day, Week, Month, Semester and Agenda views, reminders, and optional Apple Calendar and Reminders sync.
 - **Timer and grades:** one study timer on every page, in the menu bar and in the Planner: focus sessions and breaks (25/5, 50/10, 90/20 or your own), a stopwatch, gentle chimes and notifications, focus sounds, a daily goal and streak, and your focus time logged to each subject. Plus a grade calculator with HD/D/Cr/P/F bands.
 - **Connected notes:** a graph where clicking a page shows everything it connects to and exactly where each link appears (heading, sentence, slide, Open Here); a link picker for any page, heading or paragraph; typed links (builds on, prerequisite for…); backlinks and unlinked mentions on every page; a knowledge map coloured by how well you know each page; a concept map; study paths; live embeds; and Boards (whiteboards saved as JSON Canvas).
